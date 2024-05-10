@@ -14,14 +14,10 @@ Since 2001, CDL had served as the incubator for ARK infrastructure, consisting p
 
 To jumpstart the process, CDL sought a collaboration with DuraSpace, an independent not-for-profit organization providing leadership for open technologies and communities such as Fedora, DSpace, and VIVO. With DuraSpace/LYRASIS’s help, the ARK outreach efforts have included:
 
-Assembling and consulting with an ARK advisory group,
-
-Developing procedures for shared maintenance of the organizational registry,
-
-Consulting with the wider ARK community on requirements, priorities and models for shared community and infrastructure management,
-
-Guiding the ARK specification through the IETF Informational RFC process, as well as,
-
-Participating in an initiative to gauge the scope of ARK usage world-wide.
+* Assembling and consulting with an ARK advisory group,
+* Developing procedures for shared maintenance of the organizational registry,
+* Consulting with the wider ARK community on requirements, priorities and models for shared community and infrastructure management,
+* Guiding the ARK specification through the IETF Informational RFC process, as well as,
+* Participating in an initiative to gauge the scope of ARK usage world-wide.
 
 These activities were just a start, and growth continues in the [ARK Alliance](https://arks.org/).
