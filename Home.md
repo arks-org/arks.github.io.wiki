@@ -6,7 +6,8 @@ In January 2021, the community that matured from that collaboration was renamed 
 
 and it became the new public face of the work that continues from the ARKs-in-the-Open project. Please visit [arks.org](https://arks.org/) as the first stop for information about ARKs – their users, community, software, best practices, etc. The older website (this wiki) continues to provide collaboration support for the ARK Alliance's working groups listed in the sidebar.
 
-Project Summary
+## Project Summary
+
 As of January 2021 [over 700 institutions](https://www.google.com/maps/d/edit?mid=1ALGeRERECL36f2pg7pqrthUYNmuU43UM&ll=10.201358844596172%2C0&z=2) (research, not-for-profit, private, government) across the world had registered to use ARKs.  They created an estimated 8.2 billion ARKs with publicly resolvable links to objects (digital, physical, people, places, etc).
 
 Since 2001, CDL had served as the incubator for ARK infrastructure, consisting primarily of the specification, a registry of organizations using ARKs, and a global resolver service. To achieve long-term sustainability, the ARK infrastructure had to emerge from CDL and mature in partnership with multiple organizations and community participants to guide its future.
