@@ -9,7 +9,7 @@ are unlikely to be of general ARK user interest, consisting mostly of meeting ag
 * [[ARKA Outreach WG wiki]]
 * [[ARKA Technical WG wiki]]
 * [[ARKA Advisory WG wiki]]
-* [[ARKA NAAN WG wiki]] &nbsp;&nbsp;&nbsp; (not public due to PII)
+* [ARKA NAAN WG wiki](https://github.com/CDLUC3/naan_reg_priv/wiki) &nbsp;&nbsp;&nbsp;&nbsp; (not public due to PII)
 
 Those documents and more are still being converted from the [ARKs-in-the-Open](https://wiki.lyrasis.org/display/ARKs/ARKs+in+the+Open+Project) wiki, which is no longer maintained. 
 
