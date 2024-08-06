@@ -4,7 +4,6 @@ The conversion was done with the assistance of https://github.com/briggsyj/confl
 * https://github.com/KineticCafe/confluence-to-github
 * https://github.com/xtaran/confluence-to-github
 * https://github.com/bkis/confluence-to-github
-* https://github.com/bkis/confluence-to-github
 
 This is the root of a partial archive of the ARKs-in-the-Open wiki, no longer maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. 
 
