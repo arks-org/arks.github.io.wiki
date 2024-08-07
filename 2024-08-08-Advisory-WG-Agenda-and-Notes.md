@@ -1,5 +1,5 @@
 ### Attendees
-* Sherlock Holmes, John Watson
+* Sherlock Holmes, John Watson, Inspector Lestrade
 
 ### Goals
 * Stop Moriarty
