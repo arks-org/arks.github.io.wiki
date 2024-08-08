@@ -6,7 +6,7 @@ WG meetings are generally held every other month, **16:00-17:00 UTC, on the seco
 
 Members use the email list [arka-advisory-group@googlegroups.com](mailto:arka-advisory-group@googlegroups.com) and its [online archive](https://groups.google.com/g/arka-advisory-group). Use the [ARKA group union list](https://groups.google.com/g/archival-resource-key-alliance) to email all ARKA groups at once.
 
-* [WG recruiting page](https://arks.org/community-groups.md#advisory-group-meetings), which lists goals and membership
+* [WG recruiting page](https://arks.org/community-groups.md#advisory-group), which lists goals and membership
 * [Ancillary documents](#wg-documents)
 
 ## Meeting agendas and notes
