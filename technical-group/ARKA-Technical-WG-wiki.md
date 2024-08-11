@@ -18,6 +18,7 @@ click the link you just created to open a new empty document, paste, and make
 appropriate changes within the general format. Note that in page titles all
 hyphens are automatically replaced by spaces, so YYYY-MM-DD becomes YYYY MM DD.
 
+* [[2024-08-13-Technical-WG-Agenda-and-Notes]]
 * [[2024-07-09-Technical-WG-Agenda-and-Notes]]
 * [[2024-06-11-Technical-WG-Agenda-and-Notes]]
 * [[2024-05-14-Technical-WG-Agenda-and-Notes]]
