@@ -21,7 +21,8 @@
 
 | Item | Owner |
 |:--|:--|
-| Status of confluence to github wiki conversion | John |
+| Status of confluence to github wiki conversion <br>Markdown workarounds: no lists in tables, no real hierarchy,<br>no hyphens in filenames (else recovery in note 1) | John |
+* `git pull; git mv '2024'$'\342\200\220''08'$'\342\200\220''13-Technical-WG-Agenda-and-Notes.md' 2024-08-13-Technical-WG-Agenda-and-Notes.md`
 * notes...
 
 | Item | Owner |
