@@ -11,7 +11,7 @@
 | Item | Owner |
 |:--|:--|
 | Announcements | all |
-* 1st note
+* Tom Creighton retiring from ARKA
 * 2nd note
 
 | Item | Owner |
