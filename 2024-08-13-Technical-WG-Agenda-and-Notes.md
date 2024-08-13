@@ -11,7 +11,7 @@
 | Item | Owner |
 |:--|:--|
 | Announcements | all |
-* Tom Creighton retiring from ARKA
+* Tom Creighton retiring from ARKA and turning it over to Randy Wilson (also of FamilySearch).
 * 2nd note
 
 | Item | Owner |
