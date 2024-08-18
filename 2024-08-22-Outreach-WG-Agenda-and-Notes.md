@@ -30,7 +30,8 @@
 |:--|:--|
 | Plan ARKA Community Call | all |
 
-* Coming out of an earlier proposal to have an open ARKA Community Call, maybe a zoom call if that makes the most sense; need to decide when and how long; aiming for Fall  
+From AG meeting, looking for volunteers...
+* to plan an open ARKA Community Call, maybe a zoom call if that makes the most sense; need to decide when and how long; aiming for Fall  
 * totally open, or just ARKA working group members  
 * topics: working groups update (for groups and community?)
 * we could publicize to the world that this open meeting about ARKA working groups is happening; rather than an external outreach exercise, the initial impetus was so that both internal and external people can better understand how ARKA groups work  
@@ -45,4 +46,4 @@
 *
 
 ### Action items
-- [ ] JK to ask for WG volunteers to plan the Community call
+- [ ] 
