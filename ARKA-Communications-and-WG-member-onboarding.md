@@ -1,17 +1,8 @@
-\---
+This document describes procedures for onboarding ARK Alliance (ARKA) Working Group (WG) participants. Offboarding is not described, but can be inferred by reversing the steps. For concreteness, the examples below use the ARKA Advisory Group as the WG in question.
 
-confluence-id: 230828786
+Independent of WG procedures, the latter part of the document describes the low-tech shared assets (documents, forms, email lists, etc.) of the ARKA, which select WG members will have privileges to manage.
 
-confluence-space: %%CONFLUENCE-SPACE%%
-
-\---
-
-Procedures for maintaining ARKA communications
-==============================================
-
-Created by John Kunze, last modified on May 20, 2024
-
-This article describes the low-tech shared assets (documents, forms, email lists, etc.) of the ARK Alliance (ARKA). It also describes procedures for onboarding ARKA working group participants (offboarding is not described, but can be inferred by reversing the steps). For concreteness, the examples below use the ARKA Advisory Group as the working group in question.
+## WG member onboarding
 
 Assumptions:
 
@@ -20,9 +11,10 @@ Assumptions:
     1.  In most cases, you are a chair (or vice-chair) with “admin” (perhaps “owner”) status account on the site or service, meaning that, in addition to creating and modifying content, you have the ability to create and delete accounts for other members, and to promote some of them to “admin” status. Chairs can propagate these privileges to successor chairs. Applies to arks.org, google groups, google forms, the github organization account.
     2.  Some service accounts cannot propagate privileges, so chairs have to share passwords and new chairs have to change them when previous chairs step down. Applies to mailchimp, twitter, and youtube.
 
-Online sites and services that are for direct use by the ARKA Working Groups (WGs) and the Advisory Group (AG) include
+Online sites and services that are for direct use by the ARKA Working Groups and the Advisory Group (AG) include
 
-*   wiki.lyrasis.org – group support: agendas, meeting notes, working documents, …
+*   https://github.com/arks-org/arks.github.io/wiki – group support: agendas, meeting notes, working documents, ...
+*   (wiki.lyrasis.org – FORMER group support: agendas, meeting notes, working documents, …)
 *   emailed meeting invites – using your own system; eg, Outlook, Google, Apple, …
 *   google group – email list for each group, public archives except for NAAN group
 
@@ -38,7 +30,22 @@ In the purview of the Outreach WG are oOnline sites and services for ARKA user o
 *   youtube.com/@arks\_org – ARKA channel
 *   github.org/arks-org – ARKA organization; coming soon: NAAN registry, resolver code, github pages
 
-### wiki.lyrasis.org
+### WG wiki maintenance
+
+The wiki in question is https://github.com/arks-org/arks.github.io/wiki, which points to a private sub-wiki for the NAAN WG.
+
+Goal: enable Sam to create and edit pages on the Github (GH) wiki in support of the working group.  
+Privileges: use your own wiki account; each working group chair and vice-chair confers admin privileges to the next generation.
+
+Process:
+
+1.  If Sam cannot yet edit the wiki, establish credentials by adding Sam's GH handle to the repo (the NAAN WG has a separate repo) with XXX write privleges. 
+2.  Sam should accept the invitation emailed from GH to join.
+7.  Edit the group homepage, https://arks.org/community-groups#advisory-group, and add Sam and Sam’s affiliation to the list of group members.
+
+The GH wiki XXX continues to host the user-facing (not purely group support) FAQs in English, French, and Spanish.
+
+### DEPRECATED wiki.lyrasis.org
 
 Goal: enable Sam to create and edit pages on the Confluence wiki at lyrasis.org in support of the working group.Privileges: use your own wiki account; each working group chair and vice-chair confers admin privileges to the next generation.
 
@@ -94,7 +101,8 @@ _Meeting ID: 987 654 321_
 
 ### Google email groups
 
-Goal: add Sam to the google email group used to contact the entire group. Be aware that all group archives are publicly readable except for the NAAN group. Privileges: use your own google account; each working group chair and vice-chair confers admin privileges to the next generation.
+Goal: add Sam to the google email group used to contact the entire group. Be aware that all group archives are publicly readable except for the NAAN group.  
+Privileges: use your own google account; each working group chair and vice-chair confers admin privileges to the next generation.
 
 Process:
 
@@ -107,11 +115,12 @@ Process:
 
 ### Website admin access (arks.org)
 
-Goal: enable Sam to edit content on the official ARKA website (arks.org).Privileges: use your own account; each working group chair and vice-chair confers admin privileges to the next generation.
+Goal: enable Sam to edit content on the official ARKA website (arks.org).  
+Privileges: use your own account; each working group chair and vice-chair confers admin privileges to the next generation.
 
-This is currently a Wordpress site hosted by Dreamhost, although we hope to convert it to a github Pages site. Generally edit access isn't needed unless Sam is creating or editing a blog post or a document, so adding Sam can usually wait until the need arises.
+XXX This is a GH pages site at https://github.com/arks-org/arks.github.io. Edit the main branch directly and changes show up within an hour. Safer is to fork the repo and test changes on your own repo. More efficient is to manage your fork with locally installed jekyll.
 
-Process:
+OBSOLETE Process:
 
 1.  Login to arks.org/wp-admin as user [info@arks.org](mailto:info@arks.org); this email address is also where site “contact us” feedback is sent (it gets a fair amount of spam, despite the anti-spam filtering in place).
 2.  From the sidebar, select Users. 
@@ -120,12 +129,15 @@ Process:
 
 ### Email forums
 
-Goal: connect Sam to the main ARKs forums in English and French. Consider asking another member with admin privileges to grant you admin privileges on one or both of these lists.Privileges: use your own google or framalistes account; each working group chair and vice-chair confers admin privileges to the next generation.
+Goal: connect Sam to the main ARKs forums in English and French. Consider asking another member with admin privileges to grant you admin privileges on one or both of these lists.  
+Privileges: use your own google or framalistes account; each working group chair and vice-chair confers admin privileges to the next generation.
 
 Process:
 
 1.  If not already subscribed, Sam should visit [https://groups.google.com/g/arks-forum](https://groups.google.com/g/arks-forum) to subscribe to the main ARKs forum.
 2.  (optional) Sam may wish to visit [https://framalistes.org/sympa/info/arks-forum-fr](https://framalistes.org/sympa/info/arks-forum-fr) to subscribe to the French ARKs forum.
+
+## Procedures for maintaining general ARKA communications
 
 ### Google forms (NAAN request, Expression of Interest)
 
@@ -149,13 +161,13 @@ The ARKA X / twitter user/handle @arks\_org is used for tweeting. An automatic t
 
 The ARKA mastodon user/handle @arks\_org is used to toot whatever is tweeted.
 
-A youtube channel at [https://www.youtube.com/channel/UCZkjLNV0CvxA92mSOzTuGxg](https://www.youtube.com/channel/UCZkjLNV0CvxA92mSOzTuGxg) is set aside for ARKA-related content such as tutorials and webinars. The associated user is arksalliance@gmail.com.
+A youtube channel at https://www.youtube.com/@arks_org is set aside for ARKA-related content such as tutorials and webinars. The associated user is arksalliance@gmail.com.
 
 ### Github
 
 Privileges: login with your own github account; working group chairs confer admin privileges to the next generation.
 
-The official ARKA github repo is [https://github.com/arks-org](https://github.com/arks-org). This is envisioned to be the home of the NAAN registry, the ARK specification, the resolver code, and possibly the arks.org content (replacing the Wordpress site). New users are invited by an existing user.
+The official ARKA github repo is [https://github.com/arks-org](https://github.com/arks-org). This is the home of the NAAN registry, the ARK specification, the resolver code, and the arks.org static website content. New users are invited by an existing user.
 
 ### Credentials
 
