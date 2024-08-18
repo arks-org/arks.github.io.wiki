@@ -68,5 +68,21 @@ jk: next step is to add .well-known
 rw: ok if static site looks clunky, but we need things to look like someone cares; lends credence if things are kept up to date  
 jk: we could use regular feedback on whether things are clear and complete
 
+### Zoom chat
+```
+08:08:09 From John Kunze to Everyone:
+    https://github.com/arks-org/arks.github.io/wiki/2024-08-13-Technical-WG-Agenda-and-Notes
+08:11:46 From Lautaro Matas to Everyone:
+    mi github is lmatas
+08:17:19 From Karen Hanson to Everyone:
+    I have the edit button
+08:29:08 From Lautaro Matas to Everyone:
+    I am sorry, I need to leave in 2 mins
+08:29:14 From Lautaro Matas to Everyone:
+    beacause another meeting
+08:54:59 From Greg Janée to Everyone:
+    I'm getting called out, new wiki looks good!
+```
+
 ### New action items
 - [ ] RW will look into blog post about FS use of Accept headers
