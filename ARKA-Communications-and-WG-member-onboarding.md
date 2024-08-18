@@ -39,7 +39,7 @@ Privileges: use your own wiki account; each working group chair and vice-chair c
 
 Process:
 
-1.  If Sam cannot yet edit the wiki, establish credentials by adding Sam's GH handle to the repo (the NAAN WG has a separate repo) with XXX write privleges. 
+1.  If Sam cannot yet edit the wiki, establish credentials by adding Sam's GH handle to the repo (the NAAN WG has a separate repo) with "write" privleges. 
 2.  Sam should accept the invitation emailed from GH to join.
 7.  Edit the group homepage, https://arks.org/community-groups#advisory-group, and add Sam and Sam’s affiliation to the list of group members.
 
