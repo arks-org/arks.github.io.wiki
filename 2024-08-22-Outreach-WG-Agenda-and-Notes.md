@@ -1,5 +1,3 @@
-# 2024-08-22 Outreach WG Agenda and Notes
-
 ### Attendees
 * 
 
