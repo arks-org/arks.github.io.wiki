@@ -14,3 +14,5 @@ ARKs-in-the-Open Working Groups share the following features.
 *   Each WG is free to decide how it will conduct internal communication (email, Slack channel, etc) and to set its own meeting schedule. Meetings are usually teleconferences.
     
 *   Each WG is responsible for maintaining the WG wiki page, which should include schedules and links to agendas and meeting notes.
+
+Procedures for onboarding and offboarding WG members are documented in [[ARKA-Communications-and-WG-member-onboarding]].
