@@ -1,5 +1,7 @@
 [ARK community pages](https://github.com/arks-org/arks.github.io/wiki)
-* [Outreach WG](ARKA-Outreach-WG-wiki)
-* [Technical WG](ARKA-Technical-WG-wiki)
-* [Advisory WG](ARKA-Advisory-WG-wiki)
-* [NAAN WG](https://github.com/CDLUC3/naan_reg_priv/wiki)
+* [Outreach WG wiki](ARKA-Outreach-WG-wiki)
+* [Technical WG wiki](ARKA-Technical-WG-wiki)
+* [Advisory WG wiki](ARKA-Advisory-WG-wiki)
+* [NAAN WG wiki](https://github.com/CDLUC3/naan_reg_priv/wiki)
+
+[NAAN Curator Schedule](https://github.com/CDLUC3/naan_reg_priv/wiki/Curator-Duties-and-Roster#duty-roster)
