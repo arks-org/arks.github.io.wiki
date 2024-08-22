@@ -26,6 +26,13 @@
 
 | Item | Owner |
 |:--|:--|
+| Proposed new [[Spanish/Portuguese email forum](https://groups.google.com/g/arks-forum-ib) | |
+
+* admin
+* announcing
+
+| Item | Owner |
+|:--|:--|
 | Plan ARKA Community Call | all |
 
 From AG meeting, looking for volunteers...
