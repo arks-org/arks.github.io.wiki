@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* Omo Oaiya, John Jung, John Kunze
 
 ### Goals
 * 
