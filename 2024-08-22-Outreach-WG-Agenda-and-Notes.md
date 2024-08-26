@@ -39,7 +39,7 @@
 
 | Item | Owner |
 |:--|:--|
-| Proposed new [[Spanish/Portuguese email forum](https://groups.google.com/g/arks-forum-ib) | |
+| Proposed new [Spanish/Portuguese email forum](https://groups.google.com/g/arks-forum-ib) | |
 
 * arks-forum-ib (iberophone forum)
 * there are three admins right now
