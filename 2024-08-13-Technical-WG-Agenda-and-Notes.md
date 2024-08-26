@@ -21,7 +21,7 @@ jk: the NAAN working group is prepared to receive a block of 4 new NAANs records
 
 | Item | Owner |
 |:--|:--|
-| Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([[ARKA-Calendar]]). | all |
+| Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
 rw: would be good to have blog post about FS use of Accept type  
 gj: might be good to present at the USE conference (I'll be going, presenting curriculum for data curation)  
