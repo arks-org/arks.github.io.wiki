@@ -1,11 +1,14 @@
 #### Work in Progress
 
-This archive currently contains many broken links and rough spots that have not yet been fixed after initial conversion of an HTML dump 2024-07-23 of the ARKs-in-the-Open Confluence wiki. 
+This archive currently contains many broken links (although the pages are
+actually in the archive) and rough spots that have not yet been fixed after
+initial conversion of an HTML dump 2024-07-23 of the ARKs-in-the-Open
+Confluence wiki. The conversion was done with the assistance of
 
-The conversion was done with the assistance of
 * https://github.com/briggsyj/confluence-to-markdown
 
 after failing to get anything working with XML dumps via 
+
     * https://github.com/KineticCafe/confluence-to-github
     * https://github.com/xtaran/confluence-to-github
     * https://github.com/bkis/confluence-to-github
@@ -26,7 +29,7 @@ Some other documents that are actively maintained and hosted elsewhere
 * [[ARKs in the Open Project]]
 * [Sustainability Working Group](ARKA-Sustainability-WG-wiki)
 
-## Moving towards arks.org hosting
+#### Moving towards arks.org hosting (broken links)
 
 *   [ARK Identifiers FAQ](ARK-Identifiers-FAQ_131533156.html)
 *   [🇫🇷 FAQ sur les identifiants ARK](178880619.html)
