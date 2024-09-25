@@ -10,23 +10,20 @@ This is the root of a partial archive of the ARKs-in-the-Open wiki, no longer ma
 To avoid confusion and duplication, this archive will no longer contain meeting notes or some other documents relevant to the ARK community; they will be available elsewhere in newer versions. 
 
 
-ARKs (ARKs in the Open)
-=======================
+## ARKs-in-the-Open (AITO) Archive
 
 |     |     |
 | --- | --- |
-| Key | ARKs |
-| Name | ARKs in the Open |
-| Description |     |
 | Created by | awoods (Jun 15, 2018) |
 
-  
-  
+
+* [[ARKs in the Open Project]]
+
+* [Sustainability Working Group](ARKA-Sustainability-WG-wiki)
+
 
 Available Pages:
 ----------------
-
-* [[ARKs in the Open Project]]
 
 * xxx [ARKs in the Open Project](ARKs-in-the-Open-Project_90977633.html) ![](images/icons/contenttypes/home_page_16.png)
     
@@ -77,22 +74,6 @@ Available Pages:
         
         *   [Sustainability Working Group](Sustainability-Working-Group_108757997.html)
             
-            *   [2019-03-04 Sustainability WG Agenda and Notes](2019-03-04-Sustainability-WG-Agenda-and-Notes_108762695.html)
-            
-            *   [2019-03-18 Sustainability WG Agenda and Notes](2019-03-18-Sustainability-WG-Agenda-and-Notes_112526236.html)
-            
-            *   [2019-04-15 Sustainability WG Agenda and Notes](2019-04-15-Sustainability-WG-Agenda-and-Notes_112528479.html)
-            
-            *   [2019-05-06 Sustainability WG Agenda and Notes](2019-05-06-Sustainability-WG-Agenda-and-Notes_115802617.html)
-            
-            *   [2019-06-03 Sustainability WG Agenda and Notes](2019-06-03-Sustainability-WG-Agenda-and-Notes_120979459.html)
-            
-            *   [2019-07-01 Sustainability WG Agenda and Notes](2019-07-01-Sustainability-WG-Agenda-and-Notes_125731267.html)
-            
-            *   [2019-11-18 Sustainability WG Agenda and Notes](2019-11-18-Sustainability-WG-Agenda-and-Notes_176491149.html)
-            
-            *   [2020-02-03 Sustainability WG Agenda and Notes](2020-02-03-Sustainability-WG-Agenda-and-Notes_183075465.html)
-        
         *   [Working group archive](Working-group-archive_185991514.html)
             
             *   [AITO phase 1 goals](AITO-phase-1-goals_112526216.html)
