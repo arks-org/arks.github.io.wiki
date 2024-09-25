@@ -1,9 +1,14 @@
-#### This archive currently contains many broken links and rough spots that have not yet been fixed after initial conversion of an HTML dump 2024-07-23 of the ARKs-in-the-Open Confluence wiki. 
+#### Work in Progress
 
-The conversion was done with the assistance of https://github.com/briggsyj/confluence-to-markdown, after failing to get anything working with XML dumps via 
-* https://github.com/KineticCafe/confluence-to-github
-* https://github.com/xtaran/confluence-to-github
-* https://github.com/bkis/confluence-to-github
+This archive currently contains many broken links and rough spots that have not yet been fixed after initial conversion of an HTML dump 2024-07-23 of the ARKs-in-the-Open Confluence wiki. 
+
+The conversion was done with the assistance of
+* https://github.com/briggsyj/confluence-to-markdown
+
+after failing to get anything working with XML dumps via 
+    * https://github.com/KineticCafe/confluence-to-github
+    * https://github.com/xtaran/confluence-to-github
+    * https://github.com/bkis/confluence-to-github
 
 This is the root of a partial archive of the ARKs-in-the-Open wiki, no longer maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. 
 
@@ -18,24 +23,24 @@ Some other documents that are actively maintained and hosted elsewhere
 | --- | --- |
 | Created by | awoods (Jun 15, 2018) |
 
-
 * [[ARKs in the Open Project]]
 * [Sustainability Working Group](ARKA-Sustainability-WG-wiki)
 
+## Moving towards arks.org hosting
 
-Available Pages:
-----------------
+*   [ARK Identifiers FAQ](ARK-Identifiers-FAQ_131533156.html)
+*   [🇫🇷 FAQ sur les identifiants ARK](178880619.html)
+*   [🇪🇸 FAQ sobre identificadores ARK](185991610.html)
+*   [ARK Shoulders FAQ](ARK-Shoulders-FAQ_187180621.html)
+*   [Calendar of events](Calendar-of-events_208341505.html)
+
+## Available Pages, but broken links
 
 * xxx [ARKs in the Open Project](ARKs-in-the-Open-Project_90977633.html) ![](images/icons/contenttypes/home_page_16.png)
-    *   [ARK Identifiers FAQ](ARK-Identifiers-FAQ_131533156.html)
-    *   [🇫🇷 FAQ sur les identifiants ARK](178880619.html)
-    *   [🇪🇸 FAQ sobre identificadores ARK](185991610.html)
-    *   [ARK Shoulders FAQ](ARK-Shoulders-FAQ_187180621.html)
     *   [Communications](Communications_90979110.html)
     *   [Supporting Organizations](Supporting-Organizations_100401513.html)
     *   [NAAN Registry Working Group](NAAN-Registry-Working-Group_183075854.html)
     *   [Outreach Working Group](Outreach-Working-Group_108757994.html)
-        *   [Calendar of events](Calendar-of-events_208341505.html)
         *   [Email lists, groups, forums for outreach](208341730.html)
         *   [First newsletter ideas and mock-up – Jan 2021](208339273.html)
     *   [Technical Working Group](Technical-Working-Group_108757991.html)
