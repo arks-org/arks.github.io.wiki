@@ -24,10 +24,6 @@ Some other documents that are actively maintained and hosted elsewhere
 
 ## ARKs-in-the-Open (AITO) Archive
 
-|     |     |
-| --- | --- |
-| Created by | awoods (Jun 15, 2018) |
-
 * [[ARKs in the Open Project]]
 * [Sustainability Working Group](ARKA-Sustainability-WG-wiki)
 
@@ -41,7 +37,7 @@ Some other documents that are actively maintained and hosted elsewhere
 
 ## Available Pages, but broken links
 
-* xxx [ARKs in the Open Project](ARKs-in-the-Open-Project_90977633.html) ![](images/icons/contenttypes/home_page_16.png)
+* [ARKs in the Open Project](ARKs-in-the-Open-Project_90977633.html) ![](images/icons/contenttypes/home_page_16.png)
     *   [Communications](Communications_90979110.html)
     *   [Supporting Organizations](Supporting-Organizations_100401513.html)
     *   [NAAN Registry Working Group](NAAN-Registry-Working-Group_183075854.html)
