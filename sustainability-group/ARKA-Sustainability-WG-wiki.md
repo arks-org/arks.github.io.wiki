@@ -12,7 +12,7 @@ Sustainability Working Group
 Created by John Kunze, last modified by Kurt Ewoldsen on Feb 06, 2020
 
 Note:  Having served the purpose of exploring a possible fee-based membership organization for the ARK community, the Sustainability Working Group was retired as of 2020-02-03.  Any remaining action or discussion items have reverted to the Advisory Group.  Thanks to everyone who participated over the past months; your considered opinions and guidance helped us to clarify our objectives and refine our future plans.
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------
 
 Purpose
 =======
@@ -31,13 +31,9 @@ Deliverables
 ============
 
 *   Kickoff: clarify objectives and assign roles for the objectives
-    
 *   Month 2: share draft cost analysis and revenue strategies with the AG for early feedback
-    
 *   Month 6: propose revenue strategy and implementation plan
-    
 *   Months 7-12: seed sustainability with early adopters from within the community
-    
 *   Month 12: updated WG objectives and deliverables for the coming year, with an accordingly updated overall AITO roadmap
     
 
@@ -45,25 +41,17 @@ Resources
 =========
 
 *   Draft cost categories
-    
 *   Global ARK (and other identifiers) resolver, N2T (Name-to-Thing): [https://n2t.net](https://n2t.net/)
-    
 *   [Notes from ARK "Experts" meetings in 2018](https://wiki.duraspace.org/pages/viewpage.action?pageId=112525432), with discussions of surveys, ARK spec changes, counting ARKs, sustainability, etc
-    
 *   [Outreach WG](https://wiki.duraspace.org/display/ARKs/Outreach+Working+Group) and [Technical WG](Technical-Working-Group_108757991.html)
-    
 *   [General WG features](https://wiki.duraspace.org/pages/viewpage.action?pageId=108757988) common across AITO working groups
-    
 *   [AITO roadmap](https://wiki.duraspace.org/display/ARKs/Roadmap)
-    
 
 Working Group Members
 =====================
 
 *   Sayeed Choudhury (AG Liaison), Johns Hopkins University
-    
 *   Kurt Ewoldsen (AG Liaison), CDL
-    
 *   Martin Kalfatovic, Smithsonian Institution
 *   Brian McBride, University of Utah
 *   Roger Schonfeld, Ithaka
