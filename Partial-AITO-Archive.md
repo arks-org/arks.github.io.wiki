@@ -9,11 +9,13 @@ Confluence wiki. The conversion was done with the assistance of
 
 after failing to get anything working with XML dumps via 
 
-    * https://github.com/KineticCafe/confluence-to-github
-    * https://github.com/xtaran/confluence-to-github
-    * https://github.com/bkis/confluence-to-github
+  * https://github.com/KineticCafe/confluence-to-github
+  * https://github.com/xtaran/confluence-to-github
+  * https://github.com/bkis/confluence-to-github
 
-This is the root of a partial archive of the ARKs-in-the-Open wiki, no longer maintained, that was hosted by LYRASIS (and Duraspace) 2018-2024. 
+This is the root of a partial archive of the ARKs-in-the-Open wiki, no longer
+maintained, that was hosted by LYRASIS and Duraspace 2018-2024 (created by
+awoods, Jun 15, 2018).
 
 To reduce confusion and duplication, active working group wikis host their
 own historical meeting notes, which have been removed from this archive.
@@ -49,7 +51,6 @@ Some other documents that are actively maintained and hosted elsewhere
     *   [Technical Working Group](Technical-Working-Group_108757991.html)
         *   [Inflection change proposal](Inflection-change-proposal_176490258.html)
     *   [Advisory Group](Advisory-Group_100401444.html)
-    
     *   [Working Group Documents](Working-Group-Documents_108757988.html)
         *   [ARKs Interest Survey, 10 minutes](133366066.html)
         *   [🇫🇷 Enquête ARK](133366385.html)
