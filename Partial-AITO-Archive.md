@@ -33,7 +33,7 @@ Some other documents that are actively maintained and hosted elsewhere
 *   [🇫🇷 FAQ sur les identifiants ARK](178880619.html)
 *   [🇪🇸 FAQ sobre identificadores ARK](185991610.html)
 *   [ARK Shoulders FAQ](ARK-Shoulders-FAQ_187180621.html)
-*   [Calendar of events](Calendar-of-events_208341505.html)
+*   [ARKA Calendar](https://arks.org/calendar) (alternate wiki version [[ARKA Calendar]])
 
 ## Available Pages, but broken links
 
