@@ -20,6 +20,7 @@ format. Note: do **not** add hyphens to the github filename. If you do so your p
 effectively disappear; in page titles all, hyphens are automatically replaced by spaces, 
 so YYYY-MM-DD becomes YYYY MM DD.
 
+* [[2024-10-08-Technical-WG-Agenda-and-Notes]]
 * [[2024-08-13-Technical-WG-Agenda-and-Notes]]
 * [[2024-07-09-Technical-WG-Agenda-and-Notes]]
 * [[2024-06-11-Technical-WG-Agenda-and-Notes]]
