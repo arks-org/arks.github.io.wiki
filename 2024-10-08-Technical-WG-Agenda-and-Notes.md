@@ -10,8 +10,7 @@
 |:--|:--|
 | Announcements | all |
 
-Tom Creighton retiring from ARKA and turning it over to Randy Wilson (also of FamilySearch)  
-
+*
 
 | Item | Owner |
 |:--|:--|
@@ -40,17 +39,11 @@ Tom Creighton retiring from ARKA and turning it over to Randy Wilson (also of Fa
 
 | Item | Owner |
 |:--|:--|
-| Trying out procedures to update arks.org static pages | John |
+| Revisiting procedures to update arks.org static pages | John |
 
 * Summary: edit main branch of arks-org/arks.github.io, look at rendering (hourly syncs with arks.org)
 * More cautious: fork own copy, edit its main branch, look at rendering; ok? merge with upstream
 * More efficient: install jekyll, render instantly without git-commit, git-push to render
-
-gj: status of the spec and standardization?  
-jk: next step is to add .well-known  
-
-rw: ok if static site looks clunky, but we need things to look like someone cares; lends credence if things are kept up to date  
-jk: we could use regular feedback on whether things are clear and complete
 
 ### Zoom chat
 ```
