@@ -5,3 +5,5 @@
 * [NAAN WG wiki](https://github.com/CDLUC3/naan_reg_priv/wiki)
 
 [NAAN Curator Schedule](https://github.com/CDLUC3/naan_reg_priv/wiki/Curator-Duties-and-Roster#duty-roster)
+
+[Public arks.org source files](https://github.com/arks-org/arks.github.io)
