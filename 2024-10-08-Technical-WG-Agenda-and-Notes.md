@@ -10,7 +10,8 @@
 |:--|:--|
 | Announcements | all |
 
-*
+* should we replace this image? BnF image ARK at bottom of arks.org reported not working for Chrome users:
+  https://n2t.net/ark:/12148/btv1b8449691v/f29
 
 | Item | Owner |
 |:--|:--|
@@ -44,6 +45,7 @@
 * Summary: edit main branch of arks-org/arks.github.io, look at rendering (hourly syncs with arks.org)
 * More cautious: fork own copy, edit its main branch, look at rendering; ok? merge with upstream
 * More efficient: install jekyll, render instantly without git-commit, git-push to render
+* See https://docs.google.com/document/d/13KIygiQ6zWpRfTiLeEru-x5oFsJZb4YW6qbSmVHhkkE/edit
 
 ### Zoom chat
 ```
