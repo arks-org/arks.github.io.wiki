@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* Roxana Maurer, Dave Vieglais, Randy Wilson, John Kunze, Donny Winston
 
 ### Goals
 * 
@@ -12,6 +12,12 @@
 
 * should we replace this image? BnF image ARK at bottom of arks.org reported not working for Chrome users:
   https://n2t.net/ark:/12148/btv1b8449691v/f29
+* dv: may be related to security updates not available in other browsets
+* rw: not working for curl either; first 304, then reporting 402? (payment required)
+
+* rm: event coming up where I'll do a preso; https://cna.public.lu/en/events/2024/digitaldays.html
+"Persistent identifiers (ARKs) for long-term access to Luxembourg's digital heritage"
+* jk: preso at LD conf
 
 | Item | Owner |
 |:--|:--|
