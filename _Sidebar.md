@@ -1,4 +1,4 @@
-[ARK support wikis](https://github.com/arks-org/arks.github.io/wiki)
+[Working Group (WG) pages](https://github.com/arks-org/arks.github.io/wiki)
 * [Outreach WG wiki](ARKA-Outreach-WG-wiki)
 * [Technical WG wiki](ARKA-Technical-WG-wiki)
 * [Advisory WG wiki](ARKA-Advisory-WG-wiki)
