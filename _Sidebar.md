@@ -6,4 +6,5 @@
     * [NAAN Curator Schedule](https://github.com/CDLUC3/naan_reg_priv/wiki/Curator-Duties-and-Roster#duty-roster)
 * [ARK Alliance (ARKA) home page](https://arks.org)
   * [ARKA markdown source files](https://github.com/arks-org/arks.github.io)
+    * [Brief preview window](https://arks-org.github.io/arks.github.io/)
   * [ARKA events calendar](https://arks.org/calendar)
