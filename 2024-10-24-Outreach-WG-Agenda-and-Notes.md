@@ -20,9 +20,15 @@
 
 | Item | Owner |
 |:--|:--|
+| Translation of ARK intro/tutorial into French | Oaiya, Caron, Kunze |
+
+* 
+| Item | Owner |
+|:--|:--|
 | Follow up on ARK tooling (OJS plugin, DSpace) | |
 
 * 
+
 
 | Item | Owner |
 |:--|:--|
@@ -32,7 +38,7 @@
 
 | Item | Owner |
 |:--|:--|
-| Wikidata subgroup | Caron/Kunze |
+| Wikidata subgroup | Caron, Kunze |
 
 * 
 
