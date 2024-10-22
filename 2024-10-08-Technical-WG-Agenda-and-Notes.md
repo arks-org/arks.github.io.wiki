@@ -2,7 +2,7 @@
 * Roxana Maurer, Dave Vieglais, Randy Wilson, John Kunze, Donny Winston
 
 ### Goals
-* 
+* broken image link puzzle, resolver inflections
 
 ### Discussion items
 
