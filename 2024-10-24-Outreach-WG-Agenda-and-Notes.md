@@ -38,7 +38,9 @@
 |:--|:--|
 | Translation of ARK intro/tutorial into French | Oaiya, Caron, Kunze |
 
-* 
+* 30 minute version, auto-translate notes and slides, then human cleans up the translation
+* French and Spanish versions (Bertrand and Sergio)
+* ACTION: John will send out latest 30-minute version
 
 | Item | Owner |
 |:--|:--|
