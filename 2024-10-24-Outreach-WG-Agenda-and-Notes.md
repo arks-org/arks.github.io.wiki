@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* Bertrand Caron, Sergio Santamarina, John Kunze
 
 ### Goals
 * community meeting, ARK tooling, blog posts
