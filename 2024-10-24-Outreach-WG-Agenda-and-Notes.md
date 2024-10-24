@@ -11,6 +11,7 @@
 | Announcements | all |
 
 * John Jung leaving group
+* [World Preservation Day](https://www.dpconline.org/events/world-digital-preservation-day) Nov 7 -- publicity? time for a community update blog post?
 
 | Item | Owner |
 |:--|:--|
@@ -20,9 +21,16 @@
 
 | Item | Owner |
 |:--|:--|
+| Blog posts near-final drafts<br>[Frick](https://jkunze.net/arks.github.io/news/2024-10-25-arklet-frick-ark-minter-resolver-tool/)<br>[WACREN](https://jkunze.net/arks.github.io/news/2024-10-26-ark-community-highlight-wacren/) | O'Malley, Oaiya |
+
+* 
+
+| Item | Owner |
+|:--|:--|
 | Translation of ARK intro/tutorial into French | Oaiya, Caron, Kunze |
 
 * 
+
 
 | Item | Owner |
 |:--|:--|
