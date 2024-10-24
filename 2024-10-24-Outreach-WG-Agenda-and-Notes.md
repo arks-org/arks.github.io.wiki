@@ -10,7 +10,7 @@
 |:--|:--|
 | Announcements | all |
 
-* 
+* John Jung leaving group
 
 | Item | Owner |
 |:--|:--|
@@ -23,16 +23,22 @@
 | Translation of ARK intro/tutorial into French | Oaiya, Caron, Kunze |
 
 * 
+
 | Item | Owner |
 |:--|:--|
-| Follow up on ARK tooling (OJS plugin, DSpace) | |
+| Translation of ARK intro/tutorial into French | Oaiya, Caron, Kunze |
 
 * 
 
+| Item | Owner |
+|:--|:--|
+| Social media review | |
+
+* 
 
 | Item | Owner |
 |:--|:--|
-| Plan ARKA Community Call, Nov 14 | all |
+| Planning ARKA Community Call, Nov 14 | all |
 
 *
 
