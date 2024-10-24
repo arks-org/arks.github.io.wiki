@@ -13,6 +13,7 @@
 * John Jung leaving group
 * [World Preservation Day](https://www.dpconline.org/events/world-digital-preservation-day) Nov 7 -- publicity? time for a community update blog post?
 * new [Spanish and Portuguese email forum](https://groups.google.com/g/arks-forum-ib)
+* ongoing puzzle about breaking image ARK link (for Chrome) at bottom of arks.org homepage
 
 | Item | Owner |
 |:--|:--|
