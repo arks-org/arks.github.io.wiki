@@ -10,7 +10,7 @@
 |:--|:--|
 | Announcements | all |
 
-* John Jung leaving group
+* John Jung leaving U. of Chicago (hence our WG)
 * new [Spanish and Portuguese email forum](https://groups.google.com/g/arks-forum-ib)
 * ongoing puzzle about breaking image ARK link (for Chrome) at bottom of arks.org homepage
 
