@@ -22,6 +22,8 @@
 |:--|:--|
 | New spec with .well-known (discussed 2023.05.09) | |
 
+* https://datatracker.ietf.org/doc/draft-kunze-ark/
+* [diffs here](https://github.com/arks-org/arkspec/commit/905e56672488d41c33091143c19caaca241396c8)
 
 | Item | Owner |
 |:--|:--|
