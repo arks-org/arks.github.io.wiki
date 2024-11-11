@@ -20,19 +20,14 @@
 
 | Item | Owner |
 |:--|:--|
-| New spec with .well-known | |
+| New spec with .well-known (discussed 2023.05.09) | |
 
 
 | Item | Owner |
 |:--|:--|
 | NAAN processing update from CDL | Dave |
 
-* dv: lots of little things to clean up, behavior optimized for ARKs, not sure how to proceed wrt the hundreds of schemes     because n2t no longer holds info for individual ids
-* dv: for idinfo, each resolver in the chain should have consistent responses to build up a document
-* jk: could be addressed by best practices
-* dv: best done in the ARK spec
-* [n2t.net/pdb:](https://n2t.net/pdb:) not working -- compare to [legacy-n2t.n2t.net/pdb:](https://legacy-n2t.n2t.net/pdb:)
-* dv: on legacy n2t some resources still being accessed
+* 
 
 | Item | Owner |
 |:--|:--|
