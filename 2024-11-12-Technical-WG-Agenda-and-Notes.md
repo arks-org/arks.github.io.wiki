@@ -3,7 +3,7 @@
 
 ### Goals
 
-* new spec
+* review /.well-known/ark draft
 
 ### Discussion items
 
@@ -11,12 +11,15 @@
 |:--|:--|
 | Announcements | all |
 
-* BnF ark resolver update
+* BnF ARK resolver update
+* new blog posts:
+  * https://arks.org/news/2024-11-04-ark-community-highlight-wacren/
+  * https://arks.org/news/2024-11-07-community-update-1400-ark-organizations/
+  * https://arks.org/news/2024-11-11-arklet-frick-ark-minter-resolver-tool/
 
 | Item | Owner |
 |:--|:--|
 | Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
-
 
 | Item | Owner |
 |:--|:--|
@@ -33,9 +36,18 @@
 
 | Item | Owner |
 |:--|:--|
-| stakeholder sign off spreadsheet approving new form ARKs (ark: vs ark:/) | all |
+| stakeholder sign off approving new form ARKs (ark: vs ark:/) | all |
 
-*
+* ARKs will "appear" to break when out in the wild your published ARKs flip to the other form
+* not a good look -- when/how can we move forward with big stakeholder buy-in?
+
+| Item | Owner |
+|:--|:--|
+| number of ARK tool code repos growing | all |
+
+* do we have a role in recommending?
+* can we help with bug fixes, committers, etc?
+  * repos not updated, repos lacking dev support
 
 | Item | Owner |
 |:--|:--|
