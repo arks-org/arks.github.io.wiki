@@ -1,11 +1,3 @@
-\---
-
-confluence-id: 108757997
-
-confluence-space: %%CONFLUENCE-SPACE%%
-
-\---
-
 Sustainability Working Group
 ============================
 
