@@ -42,7 +42,7 @@ _Unless your implementation accepts ARKs in both classic form (ark:/12345/...) a
 
 _The ARK Alliance proposes to begin converting its documentation in July 2025 (a) to use the modern (ark:NAAN) form and (b) to recommend that implementations publish ARKs in the modern form. As usual, ARKA will continue to strongly recommend that implementors resolve both classic and modern ARK forms in perpetuity._
 
-_We ask that you, as an ARK stakeholder, to please indicate that you understand the risk and accept this upcoming change in the documentation published by ARKA._
+_We ask you, as an ARK stakeholder, to please indicate that you understand the risk and accept this upcoming change in the documentation published by ARKA._
 
 | When | Stakeholder | Contact | local/global | Notes |
 |:--|:--|:--|:--|:--|
@@ -54,7 +54,13 @@ _We ask that you, as an ARK stakeholder, to please indicate that you understand 
 | 2024 | ?LA Referencia | Lautaro M | yes/yes | |
 | 2024 | ?Smithsonian | Rebecca Snyder? | ?yes/yes | |
 
-With enough stakeholders on board, can we go ahead and modernize our documentation?
+We don't necessarily expect every resolver to accept both forms (the ideal), but we would like to know if (a) they want more time to make their changes before we update our documentation and (b) if they understand and accept the risks if they only accept one form.
+
+Questions:
+1. What other major stakeholders should we prioritize?
+2. Should we email a simple form to all contacts in the NAAN registry?
+3. How many responses is enough stakeholders before we can we go ahead and modernize our documentation?
+
 
 | Item | Owner |
 |:--|:--|
