@@ -60,7 +60,7 @@ With enough stakeholders on board, can we go ahead and modernize our documentati
 |:--|:--|
 | shall we tweak the ARK spec to observe '.' variants mainly/only in the last path segment? | all |
 
-Based on this arks-forum email, some platforms (eg, github) could much more easily do ARK variants if they variants (indicated by '.') only needed to be observed in the final path segment instead of in earlier path segments. Although the variant rule has been in place for over 20 years, should we consider a small change to make it easier?
+Based on this [arks-forum thread](https://groups.google.com/g/arks-forum/c/SqZtJLl2r2Q/m/atX3LkqxAAAJ), some platforms (eg, github) could much more easily do ARK variants if they variants (indicated by '.') only needed to be observed in the final path segment instead of in earlier path segments. Although the variant rule has been in place for over 20 years, should we consider a small change to make it easier?
 
 ### Zoom chat
 ```
