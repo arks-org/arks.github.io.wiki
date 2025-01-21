@@ -30,15 +30,15 @@
 
 * https://datatracker.ietf.org/doc/draft-kunze-ark/
 * [diffs here](https://github.com/arks-org/arkspec/commit/905e56672488d41c33091143c19caaca241396c8)
-* no news yet from RFC Editor
+* no news yet from RFC Editor, trying to set up discussion with Mark Nottingham
 
 | Item | Owner |
 |:--|:--|
 | proposed stakeholder sign off approving new form ARKs (ark: vs ark:/) | all |
 
-Problem: All the ARKA website documentation uses classic form ARKs, but for years the spec has been using the modern form. To reconcile this inconsistency, how about we ask priority stakeholders to agree with the reconciliation?
+Problem: All the ARKA website documentation uses classic (old) form ARKs, but for years the spec has been using the modern form. Many brand new implementations are publishing the old form. To reduce confusion and reconcile this inconsistency, how about we ask priority stakeholders to agree with the reconciliation?
 
-_Unless your implementation accepts ARKs in both classic form (ark:/12345/...) and modern form (ark:12345/...), your published ARKs may be at risk of appearing to break. Out in the wild, well-meaning aggregators and normalizers may flip your ARKs from classic (ark:/) to modern (ark:), or vice-versa, before other users attempt access with them._ 
+_Unless your implementation accepts ARKs in both classic form (ark:/12345/...) and modern form (ark:12345/...), your published ARKs may be at risk of appearing to break. In other words, just because you publish ARKs in one form, doesn't mean you're not at risk for them coming back to you in the other form. Out in the wild, well-meaning aggregators and normalizers may flip your ARKs from classic (ark:/) to modern (ark:), or vice-versa, before other users attempt access with them. (We should ask normalizers to leave modern modern and classic classic.)_ 
 
 _The ARK Alliance proposes to begin converting its documentation in July 2025 (a) to use the modern (ark:NAAN) form and (b) to recommend that implementations publish ARKs in the modern form. As usual, ARKA will continue to strongly recommend that implementors resolve both classic and modern ARK forms in perpetuity._
 
