@@ -170,3 +170,4 @@ Based on this [arks-forum thread](https://groups.google.com/g/arks-forum/c/SqZtJ
 ```
 
 ### New action items
+- [ ] rm, dv, cm to draft proposed common json format as possible best practice
