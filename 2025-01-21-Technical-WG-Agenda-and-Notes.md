@@ -20,6 +20,19 @@
 | issues updates | all |
 
 * bulk NAAN trial (John)
+Notes from Dec 2024 NAAN meeting ```
+* jk: have been working for a few months now, experimenting with bulk updates for LA Referencia; we reserve for them a block of N candidate NAANs, and they send us back N correctly formatted NAAN records
+* ab: at ROR we ask people to give us bulk assignments via a CSV file
+* bm: a CSV file sounds easier all around; I could supply a template form
+* ab: we could give people a template form to download
+* jk: that would save us the extra step of reserving candidate NAANs in advance and save them from having to get all the formatting correct
+* ACTION: bm and ab will supply example templates
+* jm: would the spreadsheet  come in to the group? or to the primary curator?
+* ab: on duty curators could review incoming spreadsheets
+* jk: we could start conservative via known representative individuals, eg, LA Referencia
+* ab: that's exactly what we do with RORs, and we don't pre-populate sheets with candidate naans
+* jk: that saves a pre-assignment step
+```
 * BnF ARK resolver status (Bertrand)
 * n2t stats as possibility (Dave)
 * NAAN request form processing (Dave)
