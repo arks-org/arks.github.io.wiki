@@ -20,7 +20,8 @@
 | issues updates | all |
 
 * bulk NAAN trial (John)
-Notes from Dec 2024 NAAN meeting ```
+Notes from Dec 2024 NAAN meeting 
+```
 * jk: have been working for a few months now, experimenting with bulk updates for LA Referencia; we reserve for them a block of N candidate NAANs, and they send us back N correctly formatted NAAN records
 * ab: at ROR we ask people to give us bulk assignments via a CSV file
 * bm: a CSV file sounds easier all around; I could supply a template form
