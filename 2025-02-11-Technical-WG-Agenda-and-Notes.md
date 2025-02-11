@@ -1,5 +1,5 @@
 ### Attendees
-* Roxana Maurer, Curtis Mirci, Dave Vieglais, Karen Hanson, Donny Winston, John Kunze
+* 
 
 ### Goals
 
@@ -11,7 +11,9 @@
 |:--|:--|
 | Announcements | all |
 
-* 
+* ARKs for Wordpress sites? (similar to ARKs for Github Pates sites)
+* Africa PID Alliance (APA) endorsement
+* proposed default ARK metadata schema to match DataCite?
 
 | Item | Owner |
 |:--|:--|
@@ -23,7 +25,24 @@
 
 - [ ] rm, dv, cm to draft proposed common json format as possible best practice
 - [x] Bertrand Caron reports that ark.bnf.fr resolver should be good with https (ok to revert homepage image link)
-* .suffixes follow up from spec
+
+| Item | Owner |
+|:--|:--|
+| .suffixes follow up | John |
+
+* Current spec doesn't look quite right; final step of normalization too harsh?
+```
+     8.  Structural characters (slash and period) are normalized: initial
+         and final occurrences are removed, and two structural characters
+         in a row (e.g., // or ./) are replaced by the first character,
+         iterating until each occurrence has at least one non-structural
+         character on either side.
+
+     9.  If there are any components with a period on the left and a slash
+         on the right, either the component and the preceding period must
+         be moved to the end of the Name part or the ARK must be thrown
+         out as malformed.
+```
 
 | Item | Owner |
 |:--|:--|
