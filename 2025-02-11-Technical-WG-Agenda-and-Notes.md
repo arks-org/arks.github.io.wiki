@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* Karen Hanson, Curtis Mirci, Randy Wilson
 
 ### Goals
 
@@ -13,7 +13,24 @@
 
 * ARKs for Wordpress sites? (similar to ARKs for Github Pates sites)
 * Africa PID Alliance (APA) endorsement
-* proposed default ARK metadata schema to match DataCite?
+
+| Item | Owner |
+|:--|:--|
+| proposed default ARK metadata schema to match DataCite? | all |
+
+* kh: maybe default, but optional
+* cm: every time the schema changes, it creates lots of work; but the schema has lots going for it; the genie is out of the bottle, eg, we already committed to Dublin Core for many ARKs
+* jk: no suggestion that this would affect older implementers; maybe we can use datacite indirectly
+* cm: one flavor of datacite, but there's talk at Utah about using ARKs with DataCite
+* jk: how to keep costs reasonable?
+* cm: on your own system you can declare that we're only at VN instead of VN+1
+* rw: who is the audience, eg, google, and who would have a problem with version incompatibility; we could use a way to interop with FS and, say, Ancestry
+* jk: maybe a genealogy profile?
+* rw: i tried to come up with a common generic gen. model
+    - very hard to get people to change
+    - easy if they're just coming in
+* cm: many of my ARK users would not want DOIs because of lack of flexibility
+* rw: ARK are so important for what we do is we lots of sources of data and we give each person an ARKs, and the sources help us troubleshoot controversy and disputes (so we need unbreakable links to sources), and we can slowly convert things to ARKs
 
 | Item | Owner |
 |:--|:--|
@@ -127,7 +144,7 @@ Questions:
 2. Should we email a simple form to all contacts in the NAAN registry?
 3. How many responses is enough stakeholders before we can we go ahead and modernize our documentation?
 
-* problem explained, no real time for discussion; to be continued
+* discussion continues via [proposed letter of consent](https://docs.google.com/document/d/1tEBk0Xy3TPgf09KHSL8UNSgSBcxObO61P6SJwS7V5pg/edit)
 
 | Item | Owner |
 |:--|:--|
