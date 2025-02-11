@@ -30,6 +30,49 @@
 |:--|:--|
 | .suffixes follow up | John |
 
+From previous meeting intro:
+
+Based on this [arks-forum thread](https://groups.google.com/g/arks-forum/c/SqZtJLl2r2Q/m/atX3LkqxAAAJ), some platforms (eg, github) could much more easily do ARK variants if they variants (indicated by '.') only needed to be observed in the final path segment instead of in earlier path segments. Although the variant rule has been in place for over 20 years, should we consider a small change to make it easier?
+
+From the discussion thread:
+```
+   There is an obvious syntactic problem, however: Both the release tags and
+   the file names often contain periods. If I understand the the ARK scheme
+   correctly, though a Name Mapping Authority is free to publish their arks
+   with qualifiers or not, a period anywhere after the "ark:" part *must*
+   indicate an object variant (I'm reading the 2023 draft here). That is
+   clearly not the case in my example above: "v2.0.13" is one single tag, not
+   a variant of a variant. Likewise with the filename at the end: There is no
+   "/gitplugin" object of which "/gitplugin.go" is a variant.
+
+This is a good question, and it highlights several issues. PID schemes make
+tradeoffs to try to be usable today and in the future. In order to be
+compatible with current internet (ie, web) practice, ARKs tried to align with
+common conventions around periods near the ends of URLs (eg, .pdf), but to keep
+parsing rules simple and to accommodate providers who prefer to organize some
+variation (eg, language: .en, .fr, .es) earlier in the path, periods would be
+treated the same way anywhere they appeared in the ARK, for example, in
+non-suffix positions such as
+
+ark:/12345/x54b92/foo.en/bar.pdf
+ark:/12345/x54b92/foo.fr/bar.pdf
+ark:/12345/x54b92/foo.de/bar.pdf
+
+OTOH, we never actually heard demand for the non-suffix position (it doesn't
+mean there's not latent demand). nd the ARK spec has avoided using examples of
+periods in non-suffix positions in order to make it a little easier if
+implementation experience suggests that the rule should be changed (so that
+periods have special meaning only in the final path component).
+
+What if that change were proposed to and approved by the Technical working
+group? First, it would take care of the "v2.0.13" in
+n2t.net/ark:/15737/p654p8z5cgjv/v2.0.13/pkg/ark/git/gitplugin.go. As for the
+"/gitplugin.go" implying the existence of a "/gitplugin" object, the latter
+(with no .suffix part, and even if there's no such file) would plausibly be
+mapped to the default variant (or the only variant), namely, the go-lang source
+file.
+```
+
 * Current spec doesn't look quite right; final step of normalization too harsh?
 ```
      8.  Structural characters (slash and period) are normalized: initial
