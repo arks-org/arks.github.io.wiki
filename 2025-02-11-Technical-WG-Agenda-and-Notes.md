@@ -1,5 +1,5 @@
 ### Attendees
-* Karen Hanson, Curtis Mirci, Randy Wilson
+* Karen Hanson, Curtis Mirci, Randy Wilson, John Kunze
 
 ### Goals
 
@@ -46,6 +46,8 @@
 | Item | Owner |
 |:--|:--|
 | .suffixes follow up | John |
+
+* we didn't get very far with this, but did note that v2.0.13 is likely a poor way to construct an ARK path
 
 From previous meeting intro:
 
@@ -108,8 +110,9 @@ file.
 |:--|:--|
 | google site search of arks.org | John |
 
-* whereas site search via bing.com and duckduckgo.com do ok with, eg, "shoulder site:arks.org", it's useless to search for ARK documentation via google.com
+* whereas site search via bing.com and duckduckgo.com do ok with, eg, "factor site:arks.org", it's useless to search for ARK documentation via google.com
 * how to restore site search via google?
+* didn't have time to  discuss
 
 | Item | Owner |
 |:--|:--|
@@ -144,12 +147,13 @@ Questions:
 2. Should we email a simple form to all contacts in the NAAN registry?
 3. How many responses is enough stakeholders before we can we go ahead and modernize our documentation?
 
-* discussion continues via [proposed letter of consent](https://docs.google.com/document/d/1tEBk0Xy3TPgf09KHSL8UNSgSBcxObO61P6SJwS7V5pg/edit)
+* discussion among kh, rw, and jk continues via [proposed letter of consent](https://docs.google.com/document/d/1tEBk0Xy3TPgf09KHSL8UNSgSBcxObO61P6SJwS7V5pg/edit)
 
 | Item | Owner |
 |:--|:--|
 | implementation ARK testing options | all |
 
+didn't get to this
 
 ### Zoom chat
 ```
