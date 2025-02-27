@@ -23,7 +23,7 @@
 |:--|:--|
 | Blog posts near-final drafts | |
 
-* BnF post
+* [Draft BnF post](https://docs.google.com/document/d/1cmyUnhXrpvs2L2h0wLJOI0KdnNdqHre5dbeWhor9Ps0/)
 
 | Item | Owner |
 |:--|:--|
