@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* (meeting canceled by chair due to travel -- will address some topics by email)
 
 ### Goals
 * social media review, documentation change notice, community meeting, blog posts
@@ -12,7 +12,7 @@
 
 * solution to breaking image ARK link (for Chrome) at bottom of arks.org homepage
 * departing member: Bertrand Caron
-* arriving member: Chloé Pochon
+* proposed new member: Chloé Pochon
 
 | Item | Owner |
 |:--|:--|
