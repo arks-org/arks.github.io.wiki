@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* Curtis Mirci, Dave Vieglais, Randy Wilson, John Kunze
 
 ### Goals
 
@@ -11,49 +11,47 @@
 |:--|:--|
 | Announcements | all |
 
-* 
+* 1500 ARK orgs; collaboration with Africa PID Alliance; IOI funding opportunity announced
 
 | Item | Owner |
 |:--|:--|
 | Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
+* rw: just had Roots Tech in SLC, 30K in person Thurs-Sat (https://www.familysearch.org/en/rootstech/)
+* rw: FS, Ancestry, and other genealogy companies have big presence there; they have an Archivists Day; it would be good place present to ARKs in future
+* rw: it's very important to be able link to people persistently; we do some heroics sometimes for preservation; don't use a relational DB these days, more Cassandra db
+
 | Item | Owner |
 |:--|:--|
 | issues updates | all |
 
-- [ ] rm, dv, cm to draft proposed common json format as possible best practice
+- [ ] rm, dv, cm to draft proposed common json format as possible best practice (no update)
 
 | Item | Owner |
 |:--|:--|
-| .suffixes follow up | John |
+| ARK metadata profile for basic use case | John |
 
-* we didn't get very far with this last time, but did note that v2.0.13 is likely a poor way to construct an ARK path
-
-
+* jk: some ARK implementers are looking for more prescriptive
+* dv: use DataCite?
+* cm: form is very complex
+* jk: compatible with is more important, extensible,
+* dv: few deprecations that I've seen, and minimal valid spec is quite small eg, articles, physical samples,
+* cm: there were some breaking changes
+* jk: compatible, extensible, minimal
+* rw: we get pushback due to complexity; records we get can be quite simple to avoid cans of worms
+* jk: propose future ARKA Tech focus is on mdata
+* all: agreed
+* dv: resolver could indicate what mdata schema is can be provided by a provider
+* rw: i've found its really hard to get others to map to mine, easier for me to look at their mdata and figure it out
+* dv: use case that comes to mind is Geoscience Australia, linked data with different formats advertized in link headers, which is very helpful for automated agents, eg, for ARKs just provide available formats
+* rw: Accept headers
+* dv: that's for format neg, not profile neg
 
 | Item | Owner |
 |:--|:--|
 | google site search of arks.org | John |
 
-* whereas site search via bing.com and duckduckgo.com do ok with, eg, "factor site:arks.org", it's useless to search for ARK documentation via google.com
-* how to restore site search via google?
-* feels high priority
-
-| Item | Owner |
-|:--|:--|
-| proposed stakeholder sign off approving new form ARKs (ark: vs ark:/) | all |
-
-Problem: All the ARKA website documentation uses classic (old) form ARKs, but for years the spec has been using the modern form. Many brand new implementations are publishing the old form. To reduce confusion and reconcile this inconsistency, how about we ask priority stakeholders to agree with the reconciliation?
-
-Idea: announce on ark-forum, and send each NAAN record contact an email, inviting them to "click if they agree"
-
-* discussion among kh, rw, and jk continues via [proposed letter of consent](https://docs.google.com/document/d/1tEBk0Xy3TPgf09KHSL8UNSgSBcxObO61P6SJwS7V5pg/edit)
-
-| Item | Owner |
-|:--|:--|
-| implementation ARK testing options | all |
-
-didn't get to this
+* dv: site search fix is hard without knowing the root causes; 1. check robots.txt can be tweaked to inform search engines; 2. look into deploying local site search with jekyll add-in
 
 ### Zoom chat
 ```
