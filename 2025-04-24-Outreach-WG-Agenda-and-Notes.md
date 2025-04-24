@@ -14,6 +14,9 @@
 * departing member: Bertrand Caron
 * new member: Chloé Pochon
 * new [ARK tutorial slides and notes in French](https://docs.google.com/presentation/d/1V7_AnsRiE3X6SSdQnq-2NYDosjp1u2u-Vqp8Lp8YX7Y/edit?usp=sharing)
+* invitation from Dutch group to present their service to ARKA groups: 
+  "We will be working towards a linked open data collection presentation the upcoming months, together with this group of 19 museums from Groningen, on [www.collectiegroningen.nl](http:/www.collectiegroningen.nl). This is still the old website. We are expecting to launch the new website before summer. If you would like for us to give a presentation on our project, we would love to. Please let us know.
+[www.erfgoedpartners.nl](http:/www.erfgoedpartners.nl/)
 
 | Item | Owner |
 |:--|:--|
