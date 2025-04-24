@@ -13,7 +13,7 @@
 * solution to breaking image ARK link (for Chrome) at bottom of arks.org homepage
 * departing member: Bertrand Caron
 * new member: Chloé Pochon
-* new version of ARK tutorial slides and notes in French
+* new [ARK tutorial slides and notes in French](https://docs.google.com/presentation/d/1V7_AnsRiE3X6SSdQnq-2NYDosjp1u2u-Vqp8Lp8YX7Y/edit?usp=sharing)
 
 | Item | Owner |
 |:--|:--|
