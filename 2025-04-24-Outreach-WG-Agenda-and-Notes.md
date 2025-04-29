@@ -10,10 +10,10 @@
 |:--|:--|
 | Announcements | all |
 
-* solution to breaking image ARK link (for Chrome) at bottom of arks.org homepage
+* solution to breaking image ARK link (for Chrome) now at bottom of arks.org homepage (fix was new cert)
 * departing member: Bertrand Caron
 * new member: Chloé Pochon
-* new [ARK tutorial slides and notes in French](https://docs.google.com/presentation/d/1V7_AnsRiE3X6SSdQnq-2NYDosjp1u2u-Vqp8Lp8YX7Y/edit?usp=sharing)
+* new [ARK tutorial slides and notes in French](https://docs.google.com/presentation/d/1V7_AnsRiE3X6SSdQnq-2NYDosjp1u2u-Vqp8Lp8YX7Y/edit?usp=sharing), based on [original slides in English](https://docs.google.com/presentation/d/1k82vP86LaHCTMOM3PuzreV4NMSnk9QPYkW_cSTii4FU/edit)
 * invitation from Dutch group to present their service to ARKA groups: 
   "We will be working towards a linked open data collection presentation the upcoming months, together with this group of 19 museums from Groningen, on [www.collectiegroningen.nl](http:/www.collectiegroningen.nl). This is still the old website. We are expecting to launch the new website before summer. If you would like for us to give a presentation on our project, we would love to. Please let us know.
 [www.erfgoedpartners.nl](http:/www.erfgoedpartners.nl/)
@@ -46,10 +46,10 @@
 * we did not have time to talk specifically about Nov 14 event
 
 ### Old action items
-- [x] John: share latest 30-minute ARK tutorial slides
-- [ ] John: see if jekyll (tech platform behind arks.org) has multi-lingual support: there is nothing built in, but some recipes exist, eg, [this one](https://www.kooslooijesteijn.net/blog/multilingual-website-with-jekyll-collections)
+- [x] John: share latest 30-minute ARK tutorial slides (above)
+- [x] John: see if jekyll (tech platform behind arks.org) has multi-lingual support: there is nothing built in, but some recipes exist, eg, [this one](https://www.kooslooijesteijn.net/blog/multilingual-website-with-jekyll-collections)
 - [ ] identify people to help with the Community meeting
 - [ ] identify people to help finish the wiki conversion
 
 ### New action items
-- [ ] Sergio to work on a Spanish translation of the ARK tutorial slides (based on the english and french versions)
+- [ ] Sergio to work on a Spanish translation of the ARK tutorial slides (based on the [english](https://docs.google.com/presentation/d/1k82vP86LaHCTMOM3PuzreV4NMSnk9QPYkW_cSTii4FU/edit) and [french](https://docs.google.com/presentation/d/1V7_AnsRiE3X6SSdQnq-2NYDosjp1u2u-Vqp8Lp8YX7Y/edit) versions)
