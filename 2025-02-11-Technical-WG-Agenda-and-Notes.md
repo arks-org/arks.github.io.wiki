@@ -11,7 +11,7 @@
 |:--|:--|
 | Announcements | all |
 
-* ARKs for Wordpress sites? (similar to ARKs for Github Pates sites)
+* ARKs for Wordpress sites? (similar to ARKs for Github Pages sites)
 * Africa PID Alliance (APA) endorsement
 
 | Item | Owner |
