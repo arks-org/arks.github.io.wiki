@@ -30,7 +30,8 @@
 |:--|:--|
 | proposed stakeholder sign off approving new form ARKs (ark: vs ark:/) | all |
 
-*
+* approach option 1: [previous letter of consent](https://docs.google.com/document/d/1tEBk0Xy3TPgf09KHSL8UNSgSBcxObO61P6SJwS7V5pg/edit)
+* approach option 2: [googleform (unpublished) for feedback](https://docs.google.com/forms/d/e/1FAIpQLSfuJRYgQmymFPOZ5XLquA1H0gLP4ZiIOH5WXEhjzsAd8o67PQ/viewform?usp=header)
 
 ### Zoom chat
 ```
