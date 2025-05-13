@@ -12,7 +12,7 @@
 | Announcements | all |
 
 * 1571 ARK orgs (approx 1 new NAAN per day)
-* new ARK spec (41) with simplified normalization per March 11 discussion
+* new ARK spec (41) with simplified normalization per [Feb 11](https://github.com/arks-org/arks.github.io/wiki/2025-02-11-Technical-WG-Agenda-and-Notes) discussion
 
 | Item | Owner |
 |:--|:--|
