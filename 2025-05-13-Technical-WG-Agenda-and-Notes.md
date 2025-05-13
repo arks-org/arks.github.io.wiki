@@ -47,14 +47,9 @@
 * c: I'd be happy to do final review
 
 ### Zoom chat
-```08:03:34 From Curtis Mirci to Everyone:
-    Draft Agenda: https://github.com/arks-org/arks.github.io/wiki/2025-05-13-Technical-WG-Agenda-and-Notes
-08:25:40 From Curtis Mirci to Everyone:
-    {15E52A92-A5CD-46FF-B605-0F34DD438562}.png
-08:35:26 From John Kunze to Everyone:
-    https://docs.google.com/document/d/1tEBk0Xy3TPgf09KHSL8UNSgSBcxObO61P6SJwS7V5pg/edit?tab=t.0
+```
 ```
 
 ### New action items
 
-- [ ] jk: revise form, ask ARKA WG members to review, and to fill it themselves as a trial
+- [ ] jk: revise form, ask ARKA WG members to review, and to fill it out themselves as a trial
