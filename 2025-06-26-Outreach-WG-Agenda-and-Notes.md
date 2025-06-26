@@ -36,6 +36,8 @@
 |:--|:--|
 | Documentation change: classic to modern ARKs | all |
 
+* please review [ARK documentation changing to show modern ARKs (ark:) by default instead of classic ARKs (ark:/)](https://docs.google.com/document/d/1UcPHcym8cGd47neRH4Ce7A5O3SBTy7diQ2yNeZlm9Uk/edit)
+
 ### Old action items
 - [ ] Sergio to work on a Spanish translation of the ARK tutorial slides (based on the [english](https://docs.google.com/presentation/d/1k82vP86LaHCTMOM3PuzreV4NMSnk9QPYkW_cSTii4FU/edit) and [french](https://docs.google.com/presentation/d/1V7_AnsRiE3X6SSdQnq-2NYDosjp1u2u-Vqp8Lp8YX7Y/edit) versions)
 
