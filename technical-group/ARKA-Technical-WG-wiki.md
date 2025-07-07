@@ -13,6 +13,7 @@ Members use the email list [arka-technical-wg@googlegroups.com](mailto:arka-tech
 
 Meetings are listed most recent first. When creating a new agenda and notes page, follow the formatting and naming conventions of the previous meeting. See [Github wiki editing tips](https://github.com/arks-org/arks.github.io/wiki/GH-Wiki-Tips) for more details.
 
+* [[2025-07-08-Technical-WG-Agenda-and-Notes]]
 * [[2025-05-13-Technical-WG-Agenda-and-Notes]]
 * [[2025-03-11-Technical-WG-Agenda-and-Notes]]
 * [[2025-02-11-Technical-WG-Agenda-and-Notes]]
