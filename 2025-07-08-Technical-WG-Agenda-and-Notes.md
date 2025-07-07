@@ -23,7 +23,7 @@
 |:--|:--|
 | classic to modern ARKs | John |
 
-* blog post and arks-forum announcement -- fun graphic?
+* [draft blog post](https://docs.google.com/document/d/1UcPHcym8cGd47neRH4Ce7A5O3SBTy7diQ2yNeZlm9Uk/edit?tab=t.0#heading=h.2ktdwbmmsohl) and arks-forum announcement -- fun graphic?
 * direct appeal to stakeholder holdouts, eg, gallica?
 
 | Item | Owner |
