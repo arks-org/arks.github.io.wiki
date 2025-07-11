@@ -13,6 +13,7 @@ Members use the email list [arka-advisory-group@googlegroups.com](mailto:arka-ad
 
 Meetings are listed most recent first. When creating a new agenda and notes page, follow the formatting and naming conventions of the previous meeting. See [Github wiki editing tips](https://github.com/arks-org/arks.github.io/wiki/GH-Wiki-Tips) for more details.
 
+* [[2025-07-10-Advisory-WG-Agenda-and-Notes]]
 * [[2025-05-08-Advisory-WG-Agenda-and-Notes]]
 * [[2025-03-13-Advisory-WG-Agenda-and-Notes]]
 * [[2025-01-09-Advisory-WG-Agenda-and-Notes]]
