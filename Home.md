@@ -1,6 +1,6 @@
-| | |
+![alt](url)| | |
 |:--:|:--:|
-| <h1><br>&nbsp;<br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <img src="images/building_the_ark.jpg" width="800" alt="Image of 3 workers working on the biblical ARK"> |
+| <h1><br>&nbsp;<br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <img width="512" height="388" alt="ARKA Labs" src="https://github.com/user-attachments/assets/ffe32074-a27c-4aa4-8cff-b49c9c4df9a8" /> |
 
 Documents on this site are maintained by, and for the benefit of, those who
 directly support the [ARK (Archival Resource Key) Alliance](https://arks.org) and the [ARK community](https://arks.org/community). They
