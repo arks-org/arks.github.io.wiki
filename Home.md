@@ -1,6 +1,6 @@
 | | |
 |:--:|:--:|
-| <h1><br>&nbsp;<br>&nbsp; ARK (Archival Resource Key) community pages <br>&nbsp;<br>&nbsp;</h1> | <img width="512" alt="ARKA Labs" src="https://github.com/user-attachments/assets/ffe32074-a27c-4aa4-8cff-b49c9c4df9a8"> |
+| <h1><br>&nbsp;<br>&nbsp; ARK (Archival Resource Key) working group and community pages <br>&nbsp;<br>&nbsp;</h1> | <img width="512" alt="ARKA Labs" src="https://github.com/user-attachments/assets/ffe32074-a27c-4aa4-8cff-b49c9c4df9a8"> |
 
 Documents on this site are maintained by, and for the benefit of, those who
 directly support the [ARK (Archival Resource Key) Alliance](https://arks.org) and the [ARK community](https://arks.org/community). They
