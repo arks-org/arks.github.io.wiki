@@ -36,6 +36,7 @@
 |:--|:--|
 | Planning ARKA Community Call, Nov 14 | all |
 
+* change meeting frequency back to once every month until Nov 14?
 * general public invited
   * who among us can commit to attending and/or speaking
 * structure
