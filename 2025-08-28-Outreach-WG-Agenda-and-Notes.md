@@ -2,23 +2,34 @@
 * 
 
 ### Goals
-* updating website look, community meeting November 14
+* updating website look, community meeting November 14, CDL website review
 
 ### Discussion items
 
 | Item | Owner |
 |:--|:--|
-| Announcements | all |
+| Any announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* NAAN workflow updates
-* N2T roadmap github repo
-* slides translations
+* Additional NAAN response letter translation in Portuguese
+  * Time for us to review this (old) letter and update all language versions
+* New [ARKs/N2T roadmap repo](https://github.com/CDLUC3/arks-n2t-roadmap)
 
 | Item | Owner |
 |:--|:--|
-| Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
+| CDL review of arks.org | |
 
-* 
+(email from Marisa Strong, CDL)
+As you know, for many years, CDL has provided the ARK community with the technical infrastructure that supports [arks.org](http://arks.org/), NAAN Registry, and [n2t.net](http://n2t.net/). These services are offered at no cost to support the global library and archives communities, including substantial ARK usage across CDL applications and the UC system. That commitment is not changing. 
+
+However, as part of our commitment to ensuring that all UC-hosted websites meet security, accessibility, and compliance requirements,  we wanted to let you know that we will be reviewing and updating our processes regarding maintaining and administering the [arks.org](http://arks.org/) website. This upcoming review will help us ensure we maintain:
+* Compliance with best practices and security standards, including secure domain management and timely application of software updates
+* Adherence to accessibility guidelines for all visitors (and compliance with WCAG 2.1 AA)
+* Proper data protection and privacy safeguards
+* Reliable uptime, backups, and disaster recovery processes
+What does this mean? This means CDL will continue doing what we already do: working closely with you to ensure [arks.org](http://arks.org/) content continues to be delivered to our communities while providing a secure and accessible experience for the global ARKs community. It also means that in the coming weeks, CDL will be updating any processes that are necessary to maintain required security and accessibility standards.  
+
+We will ensure that any required changes do not disrupt the ability for ARK community members to post content to the website. However, it may mean some changes to workflows will be necessary.  
+
 
 | Item | Owner |
 |:--|:--|
