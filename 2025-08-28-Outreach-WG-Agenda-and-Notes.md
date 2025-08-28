@@ -13,6 +13,8 @@
 * Additional NAAN response letter translation in Portuguese
   * Time for us to review this (old) letter and update all language versions
 * New [ARKs/N2T roadmap repo](https://github.com/CDLUC3/arks-n2t-roadmap)
+* New [https://arks.org/naan/stats/] page from Bob Coret, National Library of the Netherlands
+* Converting arks.org docs from classic to modern -- scheduled for month of September
 
 | Item | Owner |
 |:--|:--|
@@ -57,6 +59,8 @@ We will ensure that any required changes do not disrupt the ability for ARK comm
   * topics for next community call
 
 ### New action items
+
+- [ ] review NAAN letter response as part of ARKs documentation
 
 ### Zoom chat
 ```
