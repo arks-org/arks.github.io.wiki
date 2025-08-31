@@ -1,5 +1,5 @@
-ARKs-in-the-Open Working Groups share the following features.
--------------------------------------------------------------
+ARK Alliance Working Groups share the following features
+--------------------------------------------------------
 
 *   Within its given scope, each WG is self-directed, renewing its objectives and deliverables every 12 months.
     
