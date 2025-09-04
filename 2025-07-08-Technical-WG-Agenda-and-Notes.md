@@ -45,4 +45,4 @@
 
 ### New action items
 
-- [ ] rw: will find out send link to the CfP for rootstech conference
+- [x] rw: will find out send link to the CfP for rootstech conference
