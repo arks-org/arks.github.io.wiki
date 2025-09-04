@@ -32,6 +32,10 @@
 
 * strategy -- CSV file?
 
+| Item | Owner |
+|:--|:--|
+| Followup on recent URI/ARK hyphen encoding issue | |
+
 ### Zoom chat
 ```
 ```
