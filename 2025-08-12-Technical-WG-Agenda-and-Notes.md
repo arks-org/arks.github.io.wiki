@@ -28,9 +28,15 @@
 | followup on classic to modern ARKs | |
 
 * would be helpful to contact a few big providers who don't support modern ARKs yet 
-  * Gallica -- no
-  * Family Search -- no
-  * N2T and IA working, therefore Smithsonian
+  * Gallica -- no, they've been contacted
+  * Family Search -- no, they've been contacted
+  * N2T and EZID support both, therefore Smithsonian
+  * arklet (IA) and arklet-frick (WACREN) support both
+  * also supporting both:
+    * UNT
+    * University of Chicago
+    * National Library of Luxembourg
+    * UT Scarborough
 
 | Item | Owner |
 |:--|:--|
@@ -64,4 +70,4 @@
 
 ### New action items
 
-- [ ] 
+- [ ] none
