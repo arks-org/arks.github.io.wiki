@@ -17,14 +17,16 @@
 | followup on classic to modern ARKs | |
 
 * this is the month we said we'd be updating arks.org docs
+* volunteers to help editing the web site (github pages)?
 
 | Item | Owner |
 |:--|:--|
 | N2T resolution stats? | |
 
 * continuing discussion from last time
-  * [NAAN stats page](https://arks.org/naan/stats/)features, performance, relation to [NAAN search UI](https://cdluc3.github.io/naan_reg_priv/)
+  * [NAAN stats page](https://arks.org/naan/stats/) features, performance, relation to [NAAN search UI](https://cdluc3.github.io/naan_reg_priv/)
   * coming up with a wishlist that CDL can rank according to difficulty
+  * larger changes and feature requests https://github.com/CDLUC3/arks-n2t-roadmap
 
 | Item | Owner |
 |:--|:--|
