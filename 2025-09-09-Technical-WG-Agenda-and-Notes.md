@@ -18,7 +18,7 @@
 | followup on classic to modern ARKs | |
 
 * this is the month we said we'd be updating arks.org docs
-* volunteers to help editing the web site (github pages)?
+* volunteers to help editing the web site (github pages)? 🙋‍♂️-dw
 
 | Item | Owner |
 |:--|:--|
