@@ -10,6 +10,7 @@
 | Item | Owner |
 |:--|:--|
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
+| https://fairdo.org/fdo-conference-2026/ submissions due Oct 26. I’m working on an abstract on using ARKs for “FAIR Digital Objects”. Vienna March 2026 | dw |
 
 
 | Item | Owner |
