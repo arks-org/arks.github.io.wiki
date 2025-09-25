@@ -1,6 +1,8 @@
 ### Attendees
 * 
 
+MEETING CANCELED DUE TO INSUFFICIENT ATTENDANCE
+
 ### Goals
 * community meeting November 14; old action items
 
@@ -37,7 +39,7 @@
   * it's ok to use contact emails in the NAAN registry
   * other forums? 
 * proposed: 
-  1. 4-5 pm Los Angeles time,
+  1. 4-5 pm GMT
   1. meeting zoom format, not webinar format
   1. brief community snapshot (numbers, map, growth) and statements from the working groups,
   3. questions and answers?
