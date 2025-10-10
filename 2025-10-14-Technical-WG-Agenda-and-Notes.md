@@ -18,7 +18,18 @@
 | classic to modern ARKs and what's left to do | |
 
 * arks.org pages (not posts) DONE
-* wikipedia, NAAN response letter, NAAN request form, URI registration
+* BnF DONE
+  * Recent fixes to each of these services
+  * https://gallica.bnf.fr/ark:12148/btv1b8449691v
+  * https://ark.bnf.fr/ark:12148/cb12515307z
+  * https://data.bnf.fr/en/ark:12148/cb12515307z
+  * internally, they continue to use classic ARKs
+* NAAN response letter
+* NAAN request form
+* still to do
+  * wikipedia ARK page
+  * URI registration
+  * some high profile sites: Louvre
 
 | Item | Owner |
 |:--|:--|
