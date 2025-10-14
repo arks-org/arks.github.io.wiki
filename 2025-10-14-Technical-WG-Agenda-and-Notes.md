@@ -29,13 +29,14 @@
 * still to do
   * wikipedia ARK page
   * URI registration
-  * some high profile sites: Louvre
+  * what high profile non-modern-ARK sites should we contact?
+    * Louvre?
 
 | Item | Owner |
 |:--|:--|
 | review and update [Technical WG goals and deliverables](https://arks.org/community-groups/) | |
 
-* 
+* editable [googledoc version](https://docs.google.com/document/d/1aekuvDgvAmBgOkhEIT1MEHkNexvHsX2XjB--YOdZ3_U/edit?usp=sharing)
 
 | Item | Owner |
 |:--|:--|
@@ -46,7 +47,8 @@
 ### Old action items
 - [x] add UI change proposal to roadmap repo
 - [x] convert website to modern ARKs
-- [ ] detail resolution stats features desired
+- [ ] detailed resolution stats features desired
+   - which stats?
 
 
 ### Zoom chat
