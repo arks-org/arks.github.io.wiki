@@ -15,6 +15,7 @@ Created by John Kunze, last modified on Jun 22, 2021
 | --- | --- | --- | --- |
 | Bertrand | Feb 9 | [arks-forum-fr@framalistes.org](mailto:arks-forum-fr@framalistes.org) |     |
 | Bertrand | Mar 25 | PREMIS Implementors Group Forum <PIG@[listserv.loc.gov](http://listserv.loc.gov)\> |     |
+| Cécile | -- | Bibliopat |     |
 | jak | May 27 | ACRL Digital Scholarship Section <dss-l@[lists.ala.org](http://lists.ala.org)\> |     |
 | jak | June 16 | pidforum@discoursemail.com |     |
 | jak | June 16 | [JISC-REPOSITORIES@JISCMAIL.AC.UK](mailto:JISC-REPOSITORIES@JISCMAIL.AC.UK) |     |
