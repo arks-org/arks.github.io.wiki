@@ -29,7 +29,7 @@ Created by John Kunze, last modified on Jun 22, 2021
 | jak | June 2 | [members@iipc.simplelists.com](mailto:members@iipc.simplelists.com) |     |
 | jak | June 2 | [rda-libresearchdata@rda-groups.org](mailto:rda-libresearchdata@rda-groups.org) |     |
 | Julien | Feb 19 | [Swiss list for information and documentation specialists (Swiss-lib)](https://mailman.switch.ch/postorius/lists/swiss-lib.lists.switch.ch/) |     |
-| Julien | Feb 19 | [IIIF](https://groups.google.com/g/iiif-discuss) |     |
+| Julien | Feb 19 | Use Slack #general ? [IIIF](https://groups.google.com/g/iiif-discuss) |     |
 | Maria |     | [ezid-l@listserv.ucop.edu](mailto:ezid-l@listserv.ucop.edu) |     |
 | Karen H | Mar 16 | [digital-curation@googlegroups.com](mailto:digital-curation@googlegroups.com) |     |
 | Tracy | June 22 | [dlf-announce@lists.clir.org](mailto:dlf-announce@lists.clir.org) |     |
