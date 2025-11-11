@@ -25,6 +25,12 @@
 
 | Item | Owner |
 |:--|:--|
+| New [internet draft (41)](https://datatracker.ietf.org/doc/draft-kunze-ark/) | |
+
+*
+
+| Item | Owner |
+|:--|:--|
 | review and update [Technical WG goals and deliverables](https://arks.org/community-groups/) | |
 
 * editable [googledoc version](https://docs.google.com/document/d/1aekuvDgvAmBgOkhEIT1MEHkNexvHsX2XjB--YOdZ3_U/edit?usp=sharing)
@@ -32,13 +38,14 @@
 
 | Item | Owner |
 |:--|:--|
-| New [internet draft (41)](https://datatracker.ietf.org/doc/draft-kunze-ark/) | |
+| OJS ARK plugin not working with new version of OJS | |
 
-*
+* this has broken a number of implementations
+* how can we identify someone to work on this?
 
 | Item | Owner |
 |:--|:--|
-| Enriching legacy records to catch up to new records | |
+| Enriching legacy NAAN records to catch up to new records | |
 
 * 
 
