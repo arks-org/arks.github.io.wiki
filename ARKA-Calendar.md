@@ -8,6 +8,7 @@ This is heavily based on [the Fedora events calendar](https://wiki.lyrasis.org/d
 |     |     |     |     |     |     |
 | --- | --- | --- | --- | --- | --- |
 | Conference | Dates | Location | Description | Deadlines | Notes/Attendees/Presenters |
+| DARIAH | 2026.05.26-29 | Rome, Italy | Digital Arts and Humanities With and For Society: Building Infrastructures of Engagement | 2026-01-08 | [https://annualevent.dariah.eu/](https://annualevent.dariah.eu/)
 | BigData2024 | 2024.12-15-18 | Washington, DC | [https://bigdataieee.org/BigData2024/CallPapers.html](https://bigdataieee.org/BigData2024/CallPapers.html) |     | ARK tutorial submitted |
 | 2024 Core Forum | 2024.11.14-16 | Minneapolis | [https://coreforum.org/](https://coreforum.org/) |     | ARK tutorial accepted, but withdrawn due to scheduling conflicts |
 | ASIS&T 2024 | 2024.10.25-29 | Calgary, Canada | [https://www.asist.org/meetings-events/am/am24/](https://www.asist.org/meetings-events/am/am24/) | 9 April |     |
