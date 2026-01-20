@@ -13,6 +13,8 @@ Members use the email list [arka-outreach-wg@googlegroups.com](mailto:arka-outre
 
 Meetings are listed most recent first. When creating a new agenda and notes page, follow the formatting and naming conventions of the previous meeting. See [Github wiki editing tips](https://github.com/arks-org/arks.github.io/wiki/GH-Wiki-Tips) for more details.
 
+* [[2025-01-22 Outreach WG Agenda and Notes]]
+---
 * [[2025-10-23 Outreach WG Agenda and Notes]]
 * [[2025-09-25 Outreach WG Agenda and Notes]]
 * [[2025-08-28 Outreach WG Agenda and Notes]]
