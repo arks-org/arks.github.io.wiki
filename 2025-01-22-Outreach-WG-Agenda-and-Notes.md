@@ -14,6 +14,12 @@
 
 | Item | Owner |
 |:--|:--|
+| reviewing [group goals and deliverables](https://docs.google.com/document/d/19EOB2fDSZZGDDlyvPKgd4By_zh3s_KiKknsxP_50ZVE/edit?usp=sharing)  | |
+
+* 
+
+| Item | Owner |
+|:--|:--|
 | evaluating Zulip.com  | |
 
 * [invitation to test ARK Alliance Zulip chat](https://arks-org.zulipchat.com/join/mb2qsawondb5ryunmp6n5y6s/)
