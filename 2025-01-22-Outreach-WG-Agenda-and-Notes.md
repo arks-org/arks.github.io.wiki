@@ -1,5 +1,5 @@
 ### Attendees
-* 
+* Sergio Santamarina, John Kunze
 
 ### Goals
 * community meetings; evaluating Zulip chat app
@@ -10,13 +10,19 @@
 |:--|:--|
 | Any announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* 
+* panel proposal for DARIAH conference
+* s: conversations with Lautaro and Andrey about DPIDs
 
 | Item | Owner |
 |:--|:--|
 | reviewing [group goals and deliverables](https://docs.google.com/document/d/19EOB2fDSZZGDDlyvPKgd4By_zh3s_KiKknsxP_50ZVE/edit?usp=sharing)  | |
 
-* 
+* s: will review and comment on remaining items
+* j: would you be willing to be a co-chair?
+* s: if support means once every other month
+* s: I'd like to talk about about regional support
+* s there's a high tech library at University of Cuyo (https://www.uncuyo.edu.ar/, https://sid.uncu.edu.ar/wp/) that might be able to create a resolver replica
+* j: ACTION mention regional support to charter
 
 | Item | Owner |
 |:--|:--|
@@ -37,13 +43,15 @@ ARKA is qualified for a sponsored account with the following standard plan featu
 
 [invitation to test ARK Alliance Zulip chat](https://arks-org.zulipchat.com/join/mb2qsawondb5ryunmp6n5y6s/)
 
-| Item | Owner |
-|:--|:--|
-| Old action items | |
-
-- [ ] moving forward with website recommendations from Colorado State and CDL site review
-- [ ] translation of tutorial slidedeck notes into Spanish
-- [ ] John K and Sergio to reach out to Juan Alperin to ask if he can advise on engagement
+Zulip downsides?
+* j: it's free, but slow to respond
+* s: prefer not to have those Zulip bots
+* s: Mattermost is possible but need geek with server privileges installed locally; zulip can work fine
+* j: ok to invite all ARKA wg members to evaluate?
+* s: yes
+* j: ACTION invite pan ARKA wg members to evaluate Zulip
+* s: I'll look for way to turn off bots
+* j: ACTION will look into that too
 
 | Item | Owner |
 |:--|:--|
@@ -57,11 +65,18 @@ ARKA is qualified for a sponsored account with the following standard plan featu
 * structure?
 * [guide to avoiding zoom bombers](https://zenodo.org/records/4645429) and staff roles
 * outreach in French, Spanish, Portuguese
+* j: where to put community call notes?
+* s: prefer docs under Outreach wiki site
+* j: ACTION will do that
+* j: what about meeting frequency?
+* s: 4 times a year for general calls; regional calls determined regionally
 
+### Action items
 
-### New action items
-
-- [ ] ?
+- [ ] moving forward with website recommendations from Colorado State and CDL site review
+- [ ] translation of tutorial slidedeck notes into Spanish
+- [ ] John K and Sergio to reach out to Juan Alperin to ask if he can advise on engagement
+- [ ] jk: invite pan ARKA wg members to evaluate Zulip and look into turning off Zulip bots
 
 ### Zoom chat
 ```
