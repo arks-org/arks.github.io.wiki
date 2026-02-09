@@ -3,7 +3,7 @@
 
 ### Goals
 
-* Finish goals and deliverables for ~~2026~~2025.
+* Finish goals and deliverables for the coming year
 
 ### Discussion items
 
