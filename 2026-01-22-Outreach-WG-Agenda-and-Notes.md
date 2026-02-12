@@ -76,7 +76,7 @@ Zulip downsides?
 - [ ] moving forward with website recommendations from Colorado State and CDL site review
 - [ ] translation of tutorial slidedeck notes into Spanish
 - [ ] John K and Sergio to reach out to Juan Alperin to ask if he can advise on engagement
-- [ ] jk: invite pan ARKA wg members to evaluate Zulip and look into turning off Zulip bots
+- [x] jk: invite pan ARKA wg members to evaluate Zulip and look into turning off Zulip bots
 
 ### Zoom chat
 ```
