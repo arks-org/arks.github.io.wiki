@@ -15,7 +15,7 @@
 
 | Item | Owner |
 |:--|:--|
-| finished review and update [Technical WG goals and deliverables](https://arks.org/community-groups/) | |
+| finishing review and update [Technical WG goals and deliverables](https://arks.org/community-groups/) | |
 
 * editable [googledoc version](https://docs.google.com/document/d/1aekuvDgvAmBgOkhEIT1MEHkNexvHsX2XjB--YOdZ3_U/edit?usp=sharing)
 
