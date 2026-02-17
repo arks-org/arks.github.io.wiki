@@ -92,4 +92,5 @@ Meetings are listed most recent first. When creating a new agenda and notes page
 
 ## WG Documents
 
+* [[draft-ark-uri-scheme-00.xml]], source file for https://datatracker.ietf.org/doc/html/draft-ark-uri-scheme-00
 * [[Inflection-change-proposal]]
