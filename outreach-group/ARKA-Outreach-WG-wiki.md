@@ -8,9 +8,9 @@ Check here for general information, schedules, agendas, and notes from previous 
 We are currently evaluating chat platform alternatives to help public communication, and will be holding quarterly open calls for people using, implementing, or promoting ARK identifiers.
 <br/><br/>
 
-## For core working group members (contact info@arks.org if you'd like to join)
+## Core WG (members only) meetings
 
-Smaller focused WG meetings are generally held every other month, **16:00-17:00 UTC, on the fourth Thursday**. Connection details are included in calendar invitations.
+Smaller focused meetings for core working group members are generally held every other month, **16:00-17:00 UTC, on the fourth Thursday**. Connection details are included in calendar invitations. Contact info@arks.org if you would like to join.
 
 #### WG communication
 
@@ -23,6 +23,7 @@ Members use the email list [arka-outreach-wg@googlegroups.com](mailto:arka-outre
 
 Meetings are listed most recent first. When creating a new agenda and notes page, follow the formatting and naming conventions of the previous meeting. See [Github wiki editing tips](https://github.com/arks-org/arks.github.io/wiki/GH-Wiki-Tips) for more details.
 
+* [[2026-02-26 Outreach WG Agenda and Notes]]
 * [[2026-01-22 Outreach WG Agenda and Notes]]
 ---
 * [[2025-10-23 Outreach WG Agenda and Notes]]
