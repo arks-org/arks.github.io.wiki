@@ -1,3 +1,7 @@
+This wiki hosts information both for the [ARK Community](#ark-community) at large and for the core [Outreach Working Group](#core-outreach-wg-member-area) members.
+
+# ARK community
+
 ## Open ARK Community Calls
 
 Check here for general information, schedules, agendas, and notes from previous calls.
@@ -5,12 +9,12 @@ Check here for general information, schedules, agendas, and notes from previous 
 * [[2025-11-14 Open ARK Community Call Agenda and Notes]]
 * [[2024-11-14 Open ARK Community Call Agenda and Notes]]
 
-We are currently evaluating chat platform alternatives to help public communication, and will be holding quarterly open calls for people using, implementing, or promoting ARK identifiers.
+We are currently evaluating the Zulip.com chat platform for efficient public communication, and will be holding quarterly open calls for people who use, implement, or promote ARK identifiers.
 <br/><br/>
 
-## Core WG (members only) meetings
+# Core Outreach WG member area
 
-Smaller focused meetings for core working group members are generally held every other month, **16:00-17:00 UTC, on the fourth Thursday**. Connection details are included in calendar invitations. Contact info@arks.org if you would like to join.
+Smaller focused meetings for core working group members are generally held every other month, **16:00-17:00 UTC, on the fourth Monday**. Connection details are included in calendar invitations. Contact info@arks.org if you would like to join and can contribute regularly for 12 months or more.
 
 #### WG communication
 
