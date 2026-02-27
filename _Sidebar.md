@@ -2,7 +2,7 @@
   * [Outreach wiki](ARK-Alliance-Outreach-wiki)
   * [Technical WG wiki](ARKA-Technical-WG-wiki)
   * [Advisory WG wiki](ARKA-Advisory-WG-wiki)
-  * [NAAN WG wiki](https://github.com/CDLUC3/naan_reg_priv/wiki)
+  * [NAAN WG](https://github.com/CDLUC3/naan_reg_priv/wiki)
     * [NAAN Curator Schedule](https://github.com/CDLUC3/naan_reg_priv/wiki/Curator-Duties-and-Roster#duty-roster)
 * [[Editing main arks.org site]] (public-facing ARKA homepage)
   * [ARK Alliance (ARKA) home page](https://arks.org)
