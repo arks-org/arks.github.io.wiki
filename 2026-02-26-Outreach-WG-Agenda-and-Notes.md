@@ -58,7 +58,7 @@ ARKA is qualified for a sponsored account with the following standard plan featu
 
 ### Action items
 
-- [ ] jk: schedule next WG meeting March 23, same time
+- [x] jk: schedule next WG meeting March 23, same time
 - [ ] jk: doodle poll for next community call
 - [ ] jk: write to OpenAlex
 - [ ] ss: write to OpenAire to propose a workshop (to Jonathan England)
