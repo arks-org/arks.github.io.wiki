@@ -1,5 +1,5 @@
-Attending: 48 participants
-Duration: 60 minutes
+Attending: 48 participants. 
+Duration: 60 minutes.
 
 ### Agenda
 
