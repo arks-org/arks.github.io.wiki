@@ -12,6 +12,8 @@ Welcome (purpose and structure of meeting) (Mark Phillips, 2 mins)
 - Questions and discussion (6 mins)
 - Discussion of audience wishes for future ARK community meetings (10 mins)
 
+[Presentation slides](https://docs.google.com/presentation/d/11BLct_FhQIl9jgaFPfpisclrYcjtbYOmhIia9XHDIeo/edit?usp=sharing)
+
 ### Notes from presentations and participant questions
 
 * What is the ARK discussion forum for? Is that for ARK Alliance only or open to general ARK implementations?
