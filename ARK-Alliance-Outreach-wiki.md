@@ -9,7 +9,7 @@ Check here for general information, schedules, agendas, and notes from previous 
 * [[2025-11-14 Open ARK Community Call Agenda and Notes]]
 * [[2024-11-14 Open ARK Community Call Agenda and Notes]]
 
-We are currently evaluating the Zulip.com chat platform for efficient public communication, and will be holding quarterly open calls for people who use, implement, or promote ARK identifiers.
+We are currently evaluating the Zulip.com chat platform for efficient public communication, and will be holding periodic open calls for people who use, implement, or promote ARK identifiers.
 <br/><br/>
 
 # Core Outreach WG member area
