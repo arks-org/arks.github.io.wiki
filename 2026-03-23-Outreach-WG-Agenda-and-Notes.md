@@ -12,6 +12,7 @@
 
 * new meeting schedule: 4th Mondays, same time
 * Outreach WG wiki renamed to "Outreach wiki" (hosting both community and WG)
+* arks.org site recommendations from Colorado State are underway
 * c: PIDFest looking less likely for me to attend
 
 | Item | Owner |
