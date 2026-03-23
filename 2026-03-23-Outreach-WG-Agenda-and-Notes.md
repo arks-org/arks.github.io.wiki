@@ -15,7 +15,7 @@
 
 | Item | Owner |
 |:--|:--|
-| monitoring Zulip community chat platform  | |
+| monitoring [ARKA Zulip community chat](https://arks-org.zulipchat.com/) platform  | |
 
 * public can ask to join
   * who will let them in?
