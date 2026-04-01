@@ -6,6 +6,7 @@ This wiki hosts information both for the [ARK Community](#ark-community) at larg
 
 Check here for general information, schedules, agendas, and notes from previous calls.
 
+* [[2026-05-07 Open ARK Community Call Agenda and Notes]]
 * [[2025-11-14 Open ARK Community Call Agenda and Notes]]
 * [[2024-11-14 Open ARK Community Call Agenda and Notes]]
 
@@ -27,6 +28,7 @@ Members use the email list [arka-outreach-wg@googlegroups.com](mailto:arka-outre
 
 Meetings are listed most recent first. When creating a new agenda and notes page, follow the formatting and naming conventions of the previous meeting. See [Github wiki editing tips](https://github.com/arks-org/arks.github.io/wiki/GH-Wiki-Tips) for more details.
 
+* [[2026-04-27 Outreach WG Agenda and Notes]]
 * [[2026-03-23 Outreach WG Agenda and Notes]]
 * [[2026-02-26 Outreach WG Agenda and Notes]]
 * [[2026-01-22 Outreach WG Agenda and Notes]]
