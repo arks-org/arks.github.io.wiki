@@ -15,7 +15,7 @@
 * kh, dw: second
 * ACTION: add Julien to ggroup and calendar invite
 * jk: i'd like to call out contributions from the community, maybe with a blog post as well
-* dw: don't think it's a good idea to focus too much on individuals because it can detract from the community feeling
+* dv: don't think it's a good idea to focus too much on individuals because it can detract from the community feeling
 
 | Item | Owner |
 |:--|:--|
@@ -23,7 +23,7 @@
 
 * editable [googledoc version](https://docs.google.com/document/d/1aekuvDgvAmBgOkhEIT1MEHkNexvHsX2XjB--YOdZ3_U/edit?usp=sharing)
 * all: final edits approved
-* ACTiON: update community pagte
+* ACTiON: update community page
 
 | Item | Owner |
 |:--|:--|
