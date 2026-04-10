@@ -15,7 +15,7 @@
 
 | Item | Owner |
 |:--|:--|
-| N2T/arksorg resolver enhancements: shoulder forwarding, ...? | |
+| expanding N2A (n2t.net+arks.org) resolver service offering, eg, shoulder forwarding | |
 
 * 
 
