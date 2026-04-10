@@ -4,9 +4,10 @@ Duration: 60 minutes.
 
 Welcome (purpose and structure of meeting) (Mark Phillips, 2 mins)
 - ARK Alliance and infrastructure updates
-- ARK implementation at the Bodleian Library
-- ARK implementation at University of North Texas
-- Questions and discussion
+- ARKs at LA Referencia
+- ARKs at the Bodleian Library
+- ARKs at University of North Texas
+- Questions and open discussion
 
 * Presentation slides link
 
