@@ -12,7 +12,7 @@
 |:--|:--|
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* May 7 ARK Community Call, 0800 PT / 1100 ET / 1500 UTC
+* May 7 ARK Community Call, 0800 PT / 1100 ET / 1500 UTC [registration](https://unt.zoom.us/meeting/register/q8J0SUHnS5SkVnaLAqXTzQ)
 
 | Item | Owner |
 |:--|:--|
