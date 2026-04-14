@@ -1,9 +1,10 @@
 ### Attendees
+
 * 
 
 ### Goals
 
-* Resolver replica planning
+* shoulder forwarding; resolver replica
 
 ### Discussion items
 
@@ -11,29 +12,42 @@
 |:--|:--|
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* 
+* May 7 ARK Community Call, 0800 PT / 1100 ET / 1500 UTC
 
 | Item | Owner |
 |:--|:--|
-| expanding N2A (n2t.net+arks.org) resolver service offering, eg, shoulder forwarding | |
+| expanding N2A (n2t.net+arks.org) resolver service offering: shoulder forwarding | |
 
-* 
+* Reminder: a shoulder is a NAAN + a few more chars
+  * eg, 12345/r3 is a shoulder that subdivides the namespace of the 12345 NAAN
+* Shoulders are good for subdividing a namespace for different ARK assignment streams, eg, should devoted to ArchivesSpace objects
+  * separate forwarding rules helps in case a different org takes over maintenance
+  * shoulders can help some website have trouble with local forwarding
+* Right now N2A forwards NAANs and a few shoulders
+  * NAAN curators don't have the training or knowledge of anything other than NAAN forwarding
+
+* Supporting safe semantics: that's what _shared NAAN_ shoulders are for
+* Four _shared NAANs_:
+  * 99152 concepts
+  * 99166 agents (people, groups, agents)
+  * 99999 test ARKs
+  * 12345 example ARKs  
+  * there's a Shoulder request form just for shared NAAN shoulders (curators untrained in it)
 
 | Item | Owner |
 |:--|:--|
 | Zulip public rollout | |
 
-* 
+* volunteer to monitor public participation?
 
 | Item | Owner |
 |:--|:--|
-| replica planning | |
+| replica requirements; create recipe/scripts to make setting up a replica simple | |
 
-* part of general strategy for making ARK infrastructure less dependent on US-based orgs -- replica, NAAN processing
-* dw: walk through my proof-of-concept; when you run it
-* dv: big thing missing is registry target template containing various properties; the other issue will be having to deal with URL-encoded ids, which is sometimes not helpful; try https://github.com/CDLUC3/resolver as pluggable app, relies on sqlite; no coding needed
-* dv: challenge will not be technical, but higher level issues are DNS level naan processing; just needs secret mgmt
-* dv: I'm dealing now with big imagery files; tangentially dealing with ARKs; philosophy of identifying everything, so I'm trying to tie in ARKs and suffix passthrough with tiled geospatial datasets
+* need technical proof of concept first
+* need strong assurance that (a) replica is accurate and (b) up-to-date with latest NAAN registry info
+* need organization willing to host, monitor, and maintain replica
+* later, approach CDL for DNS changes to add replica to pool of
 
 ### Zoom chat
 ```
