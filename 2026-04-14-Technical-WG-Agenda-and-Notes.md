@@ -16,23 +16,36 @@
 
 | Item | Owner |
 |:--|:--|
-| expanding N2A (n2t.net+arks.org) resolver service offering: shoulder forwarding | |
+| clarifying N2A (n2t.net+arks.org) resolver service offering for shoulder forwarding | |
 
 * Reminder: a shoulder is a NAAN + a few more chars
   * eg, 12345/r3 is a shoulder that subdivides the namespace of the 12345 NAAN
+  * any number of shoulders are possible
+  * forwarding rules for shoulders take precedence over forwarding rule for the NAAN
+
 * Shoulders are good for subdividing a namespace for different ARK assignment streams, eg, should devoted to ArchivesSpace objects
-  * separate forwarding rules helps in case a different org takes over maintenance
-  * shoulders can help some website have trouble with local forwarding
+  * namespaces can split: separate forwarding rules helps in case a different org takes over maintenance
+  * shoulders can help websites that have trouble with local forwarding
 * Right now N2A forwards NAANs and a few shoulders
   * NAAN curators don't have the training or knowledge of anything other than NAAN forwarding
+  * should we work with NAAN WG to clarify how to register and forward shoulders via N2A?
 
-* Supporting safe semantics: that's what _shared NAAN_ shoulders are for
+* Supporting durable (safe) semantics: that's what _shared NAAN_ shoulders are for
 * Four _shared NAANs_:
   * 99152 concepts
   * 99166 agents (people, groups, agents)
   * 99999 test ARKs
   * 12345 example ARKs  
-  * there's a Shoulder request form just for shared NAAN shoulders (curators untrained in it)
+* there's a Shoulder request form just for shared NAAN shoulders (curators untrained in it)
+  * eg, 99152/h5 is for the yamz.net service
+  * 99166/w6 is for SNAC ARKs
+  * 99999/fk4 is for EZID test ARKs
+* Clunky; possible way to let any NAAN holder autonomously choose durable (safe) semantics
+  * no shoulder, no shoulder registration step for implementers or curators
+  * how: reserve a NAAN qualifier char (terminal), eg, for NAAN 88888
+    * ark:88888c/foo --> this is a concept
+    * ark:88888g/foo --> this is an agent
+    * ark:88888x/foo --> this is an example
 
 | Item | Owner |
 |:--|:--|
