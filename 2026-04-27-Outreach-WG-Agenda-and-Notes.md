@@ -18,7 +18,7 @@
 
 * [mockups from Colorado State](https://www.figma.com/proto/nkuoUSnEWJVkTaifSr9dgD/Website-Revisions?page-id=1359%3A3278&node-id=1359-3280&viewport=573%2C582%2C0.6&t=fInI7IEiDhRIHfyw-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1359%3A3280)
 * compare with [staged site changes](https://jkunze.net/arks.github.io/) so far
-* waiting for CDL review
+* next will follow CDL review for accessibility and security
 
 | Item | Owner |
 |:--|:--|
