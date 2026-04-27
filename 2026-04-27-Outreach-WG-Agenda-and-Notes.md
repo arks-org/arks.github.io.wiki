@@ -33,8 +33,8 @@
 * public can ask to join
   * who will let them in?
   * who will ban troublemakers?
+* volunteer to process Zulip requests, reviewing potential complaints for content that violates our code of conduct, and to help with onboarding new users?
 
-c,j: ask sergio if he will monitor zulip for public questions and issues
 
 | Item | Owner |
 |:--|:--|
