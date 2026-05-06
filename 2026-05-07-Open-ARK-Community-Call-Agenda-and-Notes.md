@@ -1,4 +1,4 @@
-Duration: 60 minutes.
+7 May 2026, 0800 (San Francisco) / 1100 New York / 1500 UTC, duration 60 minutes.
 
 ### Agenda
 
