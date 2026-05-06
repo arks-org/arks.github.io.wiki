@@ -6,7 +6,7 @@
 - ARK Alliance updates: John Kunze (4 mins)
 - ARK infrastructure updates from CDL: Adam Buttrick (3 mins)
 - ARKs at LA Referencia: Lautaro Matas (7 mins)
-- ARKs at the Bodleian Library: Andy Irving (7 mins)
+- ARKs at the Bodleian Libraries: Andy Irving (7 mins)
 - ARKs at University of North Texas: Mark Phillips (7 mins)
 - Questions and open discussion
 
