@@ -3,7 +3,8 @@
 ### Agenda
 
 - Welcome, purpose and structure of meeting: Mark Phillips (2 mins)
-- ARK Alliance and infrastructure updates: John Kunze (5 mins)
+- ARK Alliance updates: John Kunze (4 mins)
+- ARK infrastructure updates from CDL: Adam Buttrick (3 mins)
 - ARKs at LA Referencia: Lautaro Matas (7 mins)
 - ARKs at the Bodleian Library: Andy Irving (7 mins)
 - ARKs at University of North Texas: Mark Phillips (7 mins)
