@@ -1,6 +1,19 @@
 ### Attendees
 
-* 
+* Karen Hanson, Julien Raemy, Paul Walk, Roxana Maurer, Randy Wilson, Curtis Mirci, John Kunze
+
+jk: can we work with the NAAN wg?
+cm: any limit on numbers of shoulders?
+pw: shoulders are for downstream namespace org;
+    would we prefer them to do it downstream if they could do it?
+    how would this scale if unconstrained?
+    do we care one way or the other about distributing shoulder maintenance?
+    -- this promotes decentralization as a philosophical principle
+jk: promoting decntralization and indedendence is important
+    encourage and educate about not being dependent
+all: ok with spending time on this next few meeting
+
+zulip: invites to group
 
 ### Goals
 
@@ -13,6 +26,13 @@
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
 * May 7 ARK Community Call, 0800 PT / 1100 ET / 1500 UTC [registration](https://unt.zoom.us/meeting/register/q8J0SUHnS5SkVnaLAqXTzQ)
+* rm: managing ARKs as regional provider
+* pw: COAR pushing ARKs from lower resourced orgs
+
+https://jkunze.net/arks.github.io/
+
+* rm: WTO interested in ARKs; I'll contact them about obtaining a NAAN
+* rw: will forward contact for RootsTech conference and send slides from 2016 preso
 
 | Item | Owner |
 |:--|:--|
