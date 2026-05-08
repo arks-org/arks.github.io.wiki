@@ -1,4 +1,6 @@
-7 May 2026, 0800 (San Francisco) / 1100 New York / 1500 UTC, duration 60 minutes.
+### 7 May 2026, 0800 (San Francisco) / 1100 New York / 1500 UTC, duration 60 minutes
+
+Participants in ARK Community Calls, and in all ARK forums, are expected to comply with the [Archival Resource Key Community Code of Conduct](https://arks.org/about/ark-community-code-of-conduct/).
 
 ### Agenda
 
@@ -10,6 +12,8 @@
 - ARKs at University of North Texas: Mark Phillips (7 mins)
 - Questions and open discussion
 
+### Notes from presentations and participant questions
+
+* 37 participants
 * Presentation slides link
 
-### Notes from presentations and participant questions
