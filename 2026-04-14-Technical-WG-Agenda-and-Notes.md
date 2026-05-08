@@ -58,7 +58,7 @@ Discussion
 * pw: shoulders are for downstream namespace management; would we prefer them to do it downstream if they could do it? how would this scale if unconstrained?
 * pw: do we care one way or the other about distributing shoulder maintenance? promote decentralization as a philosophical principle?
 * jk: promoting decentralization and indedendence is important; IMO encourage and educate about not being dependent
-* all: ok with spending time on this next few meeting
+* all: ok with spending time on this next few meetings
 
 | Item | Owner |
 |:--|:--|
@@ -83,5 +83,5 @@ Discussion
 
 ### Action items
 
-- [ ]: rw: will forward contact for RootsTech conference and send slides from 2016 preso
+- [ ] rw: will forward contact for RootsTech conference and send slides from 2016 preso
 - [ ] convert ARK URI registration to modern ARKs 
