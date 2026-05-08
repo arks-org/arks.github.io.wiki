@@ -2,19 +2,6 @@
 
 * Karen Hanson, Julien Raemy, Paul Walk, Roxana Maurer, Randy Wilson, Curtis Mirci, John Kunze
 
-jk: can we work with the NAAN wg?
-cm: any limit on numbers of shoulders?
-pw: shoulders are for downstream namespace org;
-    would we prefer them to do it downstream if they could do it?
-    how would this scale if unconstrained?
-    do we care one way or the other about distributing shoulder maintenance?
-    -- this promotes decentralization as a philosophical principle
-jk: promoting decntralization and indedendence is important
-    encourage and educate about not being dependent
-all: ok with spending time on this next few meeting
-
-zulip: invites to group
-
 ### Goals
 
 * shoulder forwarding; resolver replica
@@ -28,9 +15,7 @@ zulip: invites to group
 * May 7 ARK Community Call, 0800 PT / 1100 ET / 1500 UTC [registration](https://unt.zoom.us/meeting/register/q8J0SUHnS5SkVnaLAqXTzQ)
 * rm: managing ARKs as regional provider
 * pw: COAR pushing ARKs from lower resourced orgs
-
-https://jkunze.net/arks.github.io/
-
+* jk: BTW, if folks are interested in website progress (not reviewed), see https://jkunze.net/arks.github.io/
 * rm: WTO interested in ARKs; I'll contact them about obtaining a NAAN
 * rw: will forward contact for RootsTech conference and send slides from 2016 preso
 
@@ -67,25 +52,36 @@ https://jkunze.net/arks.github.io/
     * ark:88888g/foo --> this is an agent
     * ark:88888x/foo --> this is an example
 
+Discussion
+* jk: can we work with the NAAN wg?
+* cm: any limit on numbers of shoulders?
+* pw: shoulders are for downstream namespace management; would we prefer them to do it downstream if they could do it? how would this scale if unconstrained?
+* pw: do we care one way or the other about distributing shoulder maintenance? promote decentralization as a philosophical principle?
+* jk: promoting decentralization and indedendence is important; IMO encourage and educate about not being dependent
+* all: ok with spending time on this next few meeting
+
 | Item | Owner |
 |:--|:--|
 | Zulip public rollout | |
 
 * volunteer to monitor public participation?
+* zulip invites have been sent to this working group
 
 | Item | Owner |
 |:--|:--|
 | replica requirements; create recipe/scripts to make setting up a replica simple | |
 
+* did not have time to discuss this topic
 * need technical proof of concept first
 * need strong assurance that (a) replica is accurate and (b) up-to-date with latest NAAN registry info
 * need organization willing to host, monitor, and maintain replica
-* later, approach CDL for DNS changes to add replica to pool of
+* later, approach CDL for DNS changes to add replica to pool of available resolvers
 
 ### Zoom chat
 ```
 ```
 
-### Old action items
+### Action items
 
+- [ ]: rw: will forward contact for RootsTech conference and send slides from 2016 preso
 - [ ] convert ARK URI registration to modern ARKs 
