@@ -18,9 +18,11 @@
 |:--|:--|
 | clarifying N2A (n2t.net+arks.org) shoulder request | |
 
+* at last meeting, approved spending time to advise the NAAN WG on shoulder issues
 * Old shoulder form defunct; how do users request shoulders
   - under shared NAAN
   - under their own NAAN?
+  - backing out to first principles, are shared NAANs the way forward today given new flexibility of NAAN? 
 
 | Item | Owner |
 |:--|:--|
