@@ -14,6 +14,7 @@
 
 * May 7 [Community Call slides (under construction)](https://github.com/arks-org/arks.github.io/wiki/2026-05-07-Open-ARK-Community-Call-Agenda-and-Notes)
 * New [ARK spec diffs](https://author-tools.ietf.org/iddiff?url2=draft-kunze-ark-43)
+* Version for CDL review of [ARK documentation site](https://arks-org.github.io/arks26.github.io/)
 
 | Item | Owner |
 |:--|:--|
