@@ -12,7 +12,8 @@
 |:--|:--|
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* 
+* May 7 [Community Call slides (under construction)](https://github.com/arks-org/arks.github.io/wiki/2026-05-07-Open-ARK-Community-Call-Agenda-and-Notes)
+* New [ARK spec diffs](https://author-tools.ietf.org/iddiff?url2=draft-kunze-ark-43)
 
 | Item | Owner |
 |:--|:--|
