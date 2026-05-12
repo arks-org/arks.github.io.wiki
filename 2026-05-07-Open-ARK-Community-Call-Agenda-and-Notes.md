@@ -15,5 +15,5 @@ Participants in ARK Community Calls, and in all ARK forums, are expected to comp
 ### Notes from presentations and participant questions
 
 * 37 participants
-* Presentation slides link
+* [Presentations (slides)](https://docs.google.com/presentation/d/18DkbtFYfo3Ge-PPWPJeNjh_wSbt0tvf1JbCiUxvx2vk/edit?usp=sharing)
 
