@@ -67,15 +67,11 @@ Discussion
 * jk: yes, pressure to add semantics, and we want to relieve some of that pressure by allowing them some latitude
 * rw: not a breaking change; but a general concern is that the more complex it becomes we more difficult for users to adopt and to change
 * jk: without a "terminal" letter, recipient won't know what's there unless (a) they do a metadata request and (b) get metadata that they understand; the second part pre-supposes that we first agree on a standardized metadata format (which is a huge obstacle); the convenience of imparting limited semantics inside the ARK string itself could be very powerful, provided we carefully avoid the classic pitfalls, namely, only allos the most durable semantics
-* kh: do users already do shoulders for this?
-* jk: yes, but it's very hard to set up, makes provenance of the assigning organization; hard to trace (shared NAAN) there's not a chance of interoperation; semantics are frequently made available in plain text and unsafe semantics
-
+* kh: do users already do shoulders like this?
+* jk: yes, but the current setup for conveying these semantics are hard to explain and requires ARK orgs to establish and remember a separate identity (shoulder under shared NAAN)
+* jk: also hard for ARK recipients to learn and track the assigning organization, requiring them to remember and that org X assigns ARKs under several different NAANs and lexically unrelated shoulders; in the new proposal, all semantics would be conveyed by one NAAN that optionally ends in a letter, and it would discourage people from adding non-durable semantics in their id strings
 * rw: it would help me to know that there are real users who want this
-
-I I find testimony from users who actually could use this!
-
-* jr: I like the idea but I wonder if we should rather have a separate list (NAAN disjoint namespace extension) so we could describe what c, x or whatever namespace means and easily extend the list. Perhaps this is also something ARK assigners could manage themselves and decide if they want to deploy or not. Because true, shoulders could also be used.
----
+* jr: I like the idea but I wonder if we should rather have a separate list (NAAN disjoint namespace extension) so we could describe what c, x or whatever namespace means and easily extend the list. Perhaps this is also something ARK assigners could manage themselves and decide if they want to deploy or not. Because the current shared-NAAN shoulders could also be used.
 
 | Item | Owner |
 |:--|:--|
@@ -87,15 +83,9 @@ I I find testimony from users who actually could use this!
 
 | Item | Owner |
 |:--|:--|
-| exploration of NAAN expansion | |
-
-* 
-
-| Item | Owner |
-|:--|:--|
 | replica requirements; create recipe/scripts to make setting up a replica simple | |
 
-* 
+* no time for this topic
 
 ### Zoom chat
 ```
