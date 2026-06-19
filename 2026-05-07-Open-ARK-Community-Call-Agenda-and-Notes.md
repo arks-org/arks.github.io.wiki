@@ -16,4 +16,5 @@ Participants in ARK Community Calls, and in all ARK forums, are expected to comp
 
 * 37 participants
 * [Presentations (slides)](https://docs.google.com/presentation/d/18DkbtFYfo3Ge-PPWPJeNjh_wSbt0tvf1JbCiUxvx2vk/edit?usp=sharing)
+* [Recording, Transcript, Chat Messages](https://unt.zoom.us/rec/play/X_WaOASskRpWfqrTBAgSRpKTiX9jWgM1iWBncZjsnGpy0o6j1XeZs7XqOIYMVmARb5cXwoO72JRPLY24.XsU3u-dWOvjRISrP?accessLevel=meeting&canPlayFromShare=true&from=share_recording_detail&continueMode=true&oldStyle=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Funt.zoom.us%2Frec%2Fshare%2FFX3TgU8ibNAeBv77Zi2a0PPlAo09LE3LDWPDs26Llj_FAbkw_4KI5E6HoxLxwiaY.PO30_2GZrHCFHZgT)
 
