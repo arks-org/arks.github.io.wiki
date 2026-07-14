@@ -18,6 +18,31 @@
 
 | Item | Owner |
 |:--|:--|
+| Alternate statement: NAAN extensions revisited: backwards compatible fix for clunky shared NAAN shoulders | |
+
+* ARKs are inherently cross-domain, so metadata has to be cross-domain, eg, Dublin Core or Dublin Kernel (who, what, when)
+  * Even so, cross-domain metadata is a difficult to prescribe
+  * Traditionally, embedding meaning inside the id string (without metadata) has gone very wrong, creating very unstable ids
+* But for about 10 years, ARK NAAN/shoulder policy has supported embedded meaning, carefully constrained to be _stable_ inside ARK strings
+  * This has been done using shared NAAN shoulders: allowing ARK organizations to reserve shoulders under semantic NAANs (99152, 99166, 99999, 12345)
+  * Examples: who owns 99999/fk4 ?  or 99152/h3 ?  or 99166/w6 ?
+  * Functionally, these are just like NAANs, but they convey semantics (test, concept, agent)
+* So we've had parallel procedure for reserving NAANs and shared NAAN shoulders
+  * Clunky to explain to users and difficult for recipients to understand provenance
+  * Hard to explain to curators and no backend form processing for shoulders (unlike for NAANs)
+  * Broken [Request form](https://docs.google.com/forms/d/10J2VxsaeQG-IpkqZ6wpqAKqt8hYnMSf4bxdL8ktI-to/) (not accepting submissions)
+  * Broken [Testing shoulder](https://arks.org/about/testing-arks/) (new n2t doesn't support this)
+* Is there a better way to do the broken and clunky shared NAAN shoulders? For example, <br/>
+    ark:98765       ARKs under 98765 with undisclosed semantics (as in traditional ARKs) <br/>
+    ark:98765c      ARKs under 98765 for concepts <br/>
+    ark:98765g      ARKs under 98765 for agents <br/>
+    ark:98765x      ARKs under 98765 for tests and experiments <br/>
+    ark:98765z      ARKs under 98765 for examples <br/>
+  * Backwards compatibility: opt-in with no impact on traditional NAAN uses
+  * Backwards compatibility: keep supporting current shared NAAN shoulders but encourage new way
+
+| Item | Owner |
+|:--|:--|
 | NAAN extensions revisited: a response to requests for ARK metadata | |
 
 * Many identifier schemes specialize in one kind of data, and they can afford to commit to one kind of metadata
