@@ -1,6 +1,6 @@
 ### Attendees
 
-* 
+* Curtis, Karen, Randy, John K
 
 ### Goals
 
@@ -15,6 +15,9 @@
 * Complete: [May 7 Community Call note](https://github.com/arks-org/arks.github.io/wiki/2026-05-07-Open-ARK-Community-Call-Agenda-and-Notes)
 * Recent: COAR conference talk
 * Upcoming workshop: SPNHC (Society for the Preservation of Naturual History Collections)
+* kh: Mellon grant to turn news pilot into a service with NYU; they will get ARKs as a side-effect of our workflows
+* cm: trying to figure out why DataCite mdata is different
+* jk: save the date: November 12 at 0800 Los Angeles time for next ARK Community Call
 
 | Item | Owner |
 |:--|:--|
@@ -41,10 +44,26 @@
   * Backwards compatibility: opt-in with no impact on traditional NAAN uses
   * Backwards compatibility: keep supporting current shared NAAN shoulders but encourage new way
 
+Notes
+* kh, cm: tests and examples are very practical; concepts and agents are fuzzier, may be useful for some; otoh, it doesn't hurt if you don't use them; where they're not used, they won't hurt
+* kh: we have ARKs for events and in RMAP we had concepts
+* kh: a great example is for pruning away uninteresting pids (eg, you're interested in content, not a billion linked data pids
+* jk: that way you don't waste time looking up metadata for a billion ids that might not have metadata, or whose metadata you might not be able to read
+* kh: reminds me of places to register ontologies: https://obofoundry.org/ and https://ontobee.org/
+* kh: definitely use the 1.5 billion ids use case that lets you optimize processing and not wasting time on ids you wont want to process at all; **that drives it home for me**
+* cm: what happens if someone extends a NAAN that is already shared? eg, 99152c ?
+* cm: what if someone adds a NAAN terminal to an existing ARK?
+* jk: that's discouraged, unless you're ok with multiple ARKs for the same thing or you want to replace your ARKs (both have strong downsides); the NAAN extension letter, once published, is no longer optional
+* rw: orgs can do concepts without doing the 'c' or a shoulder; current practice seems a bit backward; could encourage people to do concepts without requiring form submission; one way to encourage that is to leave the form broken!
+* rw: agent-ness won't change, but we need to be careful that any future categories reflect immutable properties; FS has persons, records, images; we parse our ARKs internally but with semantics that are not not widely recognizable
+* jk: all good
+* rw: we did once use "trk" for temporary keys
+
 | Item | Owner |
 |:--|:--|
 | NAAN extensions revisited: a response to requests for ARK metadata | |
 
+(Notes for this agenda item are in the above item.)
 * Many identifier schemes specialize in one kind of data, and they can afford to commit to one kind of metadata
 * ARKs are inherently cross-domain, so metadata has to be cross-domain, eg, Dublin Core or Dublin Kernel (who, what, when)
   * Even so, cross-domain metadata is a difficult to prescribe
@@ -84,7 +103,8 @@ Discussion from May 2026:
 |:--|:--|
 | replica requirements; create recipe/scripts to make setting up a replica simple | |
 
-* 
+* No time for this
+
 ### Zoom chat
 ```
 ```
