@@ -2,7 +2,7 @@
 * 
 
 ### Goals
-* next community meeting Nov 12? 2026; privacy policy review; site accessibility
+* next community meeting Nov 2026; privacy policy review; site accessibility
 
 ### Discussion items
 
@@ -17,9 +17,8 @@
 | in-progress CDL review of theme changes for arks.org | |
 
 * [mockups from Colorado State](https://www.figma.com/proto/nkuoUSnEWJVkTaifSr9dgD/Website-Revisions?page-id=1359%3A3278&node-id=1359-3280&viewport=573%2C582%2C0.6&t=fInI7IEiDhRIHfyw-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1359%3A3280)
-* compare with [staged site changes](https://arks-org.github.io/arks26.github.io/) so far
-* next will follow CDL review for accessibility and security
-* 3 working group members agreed to release site for CDL review
+* CDL review of [staged site changes](https://arks-org.github.io/arks26.github.io/) to be completed in a few weeks
+* how best to keep future changes accessible
 
 | Item | Owner |
 |:--|:--|
@@ -27,6 +26,7 @@
 
 * this is currently not linked from anywhere except the sitemap
 * maybe this is really a CDL issue, eg, with respect to logging and security
+* ask CDL to advise since they're in charge of access and log retention?
 
 | Item | Owner |
 |:--|:--|
@@ -37,12 +37,16 @@
   * who will ban troublemakers?
 * volunteer to process Zulip requests, reviewing potential complaints for content that violates our code of conduct, and to help with onboarding new users?
 
+The bigger question is, given that Zulip is just one tool, how best to reach out to the larger community? With what help?
+* Are there students or interns interested in helping out in exchange for "work experience"
+
 | Item | Owner |
 |:--|:--|
 | Next ARKA Community Call, Thursday Nov 12? | all |
 
-* quarterly calls may be too ambitious; maybe 2 times per year?
-* speakers, attendees
+* We talked about quarterly calls, but that may be too ambitious; but twice year is feasible
+* Can we confirm Nov 12, 0800 Los Angeles time ?
+* recruiting speakers, attendees
 
 ### Action items
 
