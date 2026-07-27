@@ -4,14 +4,17 @@ This wiki hosts information both for the [ARK Community](#ark-community) at larg
 
 ## Open ARK Community Calls
 
-Check here for general information, schedules, agendas, and notes from previous calls.
+We hold periodic open calls for people who use, implement, or promote ARK identifiers. Check here for general information, schedules, agendas, and notes from previous calls. For non-English support during a meeting, use the Zoom control toolbar to find "Show captions", toggle "enable translation", and choose the caption language you wish to see (options tested July 2026).
 
+* [[2026-11-12 Open ARK Community Call Agenda and Notes]]
 * [[2026-05-07 Open ARK Community Call Agenda and Notes]]
 * [[2025-11-14 Open ARK Community Call Agenda and Notes]]
 * [[2024-11-14 Open ARK Community Call Agenda and Notes]]
 
-We are currently evaluating the Zulip.com chat platform for efficient public communication, and will be holding periodic open calls for people who use, implement, or promote ARK identifiers.
+To complement the call sessions, we are currently evaluating public participation via the Zulip.com chat platform.
 <br/><br/>
+
+---
 
 # Core Outreach WG member area
 
