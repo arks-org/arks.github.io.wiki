@@ -9,8 +9,9 @@ Participants in ARK Community Calls, and in all ARK forums, are expected to comp
 - Welcome, purpose, and structure of meeting: Mark Phillips (2 mins)
 - ARK Alliance updates: John Kunze (4 mins)
 - ARK infrastructure updates from CDL: Adam Buttrick (3 mins)
-- ARKs at National Library of Luxembourg: Roxana Maurer (7 mins)
-- ...
+- ARKs at the National Library of Luxembourg: Roxana Maurer (7 mins)
+- ARKs at the University of Toronto Scarborough Library: Kyle Huynh (7 mins)
+- ARKs at the University of Utah: Curtis Mirci (7 mins)
 - Questions and open discussion
 
 ### Notes from presentations and participant questions
