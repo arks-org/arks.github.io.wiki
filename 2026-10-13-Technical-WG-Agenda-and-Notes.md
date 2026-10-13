@@ -13,16 +13,19 @@
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
 * November 12 at 0800 Los Angeles time for next ARK Community Call
+* WP plugin
 
 | Item | Owner |
 |:--|:--|
 | NAAN request form revisions; usable for shared-NAAN shoulders? | |
 
-* 
+* https://docs.google.com/document/d/1RfU5RIUHyzKJSjQvNNPKMht0vgoCQK-ykNeLo6wsC3Y/edit?usp=sharing
 
 | Item | Owner |
 |:--|:--|
 | NAAN extensions draft: backwards compatible fix for clunky shared NAAN shoulders | |
+
+Draft: https://docs.google.com/document/d/1ZdXtuP9RqwjRleDX2Zo5U3doFO0EomZZOA4YogG-_64/edit?usp=sharing
 
 Basis for draft follows:
 * ARKs are inherently cross-domain, so metadata has to be cross-domain, eg, Dublin Core or Dublin Kernel (who, what, when)
