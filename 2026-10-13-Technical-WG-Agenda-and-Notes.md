@@ -30,6 +30,8 @@
 
 First draft text for ARK spec: https://docs.google.com/document/d/1ZdXtuP9RqwjRleDX2Zo5U3doFO0EomZZOA4YogG-_64/edit?usp=sharing
 
+* Trying out notion of "connate NAANs" (connate ARKs). Connate is an adjective meaning born together, existing from birth (innate or inborn), or closely joined by growth. It also suggests "connote".
+
 Basis for draft follows (from last meeting):
 * ARKs are inherently cross-domain, so metadata has to be cross-domain, eg, Dublin Core or Dublin Kernel (who, what, when)
   * Even so, cross-domain metadata is a difficult to prescribe
