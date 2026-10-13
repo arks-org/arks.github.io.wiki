@@ -12,22 +12,25 @@
 |:--|:--|
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* November 12 at 0800 Los Angeles time for next ARK Community Call
-* WP plugin
+* November 12 at 0800 Los Angeles time for next ARK Community Call. Registration is required: https://unt.zoom.us/meeting/register/JHt9QxHqSGO5TmghA3fnug
+* WP plugin from Josefrank Pernalete (Outreach)
 
 | Item | Owner |
 |:--|:--|
-| NAAN request form revisions; usable for shared-NAAN shoulders? | |
+| NAAN request form revisions; tech considerations | |
 
 * https://docs.google.com/document/d/1RfU5RIUHyzKJSjQvNNPKMht0vgoCQK-ykNeLo6wsC3Y/edit?usp=sharing
+* needing clarity for users and curators
+* usable for shared-NAAN shoulders?
+* test NAANs move to update path
 
 | Item | Owner |
 |:--|:--|
 | NAAN extensions draft: backwards compatible fix for clunky shared NAAN shoulders | |
 
-Draft: https://docs.google.com/document/d/1ZdXtuP9RqwjRleDX2Zo5U3doFO0EomZZOA4YogG-_64/edit?usp=sharing
+First draft text for ARK spec: https://docs.google.com/document/d/1ZdXtuP9RqwjRleDX2Zo5U3doFO0EomZZOA4YogG-_64/edit?usp=sharing
 
-Basis for draft follows:
+Basis for draft follows (from last meeting):
 * ARKs are inherently cross-domain, so metadata has to be cross-domain, eg, Dublin Core or Dublin Kernel (who, what, when)
   * Even so, cross-domain metadata is a difficult to prescribe
   * Traditionally, embedding meaning inside the id string (without metadata) has gone very wrong, creating very unstable ids
