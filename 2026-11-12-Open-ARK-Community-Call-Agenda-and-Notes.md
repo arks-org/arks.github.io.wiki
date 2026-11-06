@@ -6,7 +6,7 @@ Participants in ARK Community Calls, and in all ARK forums, are expected to comp
 
 ### Agenda
 
-- Welcome, purpose, and structure of meeting: Mark Phillips (2 mins)
+- Welcome, purpose, and structure of meeting: John Kunze (2 mins)
 - ARK Alliance updates: John Kunze (4 mins)
 - ARK infrastructure updates from CDL: Adam Buttrick (3 mins)
 - ARKs at the National Library of Luxembourg: Roxana Maurer (7 mins)
