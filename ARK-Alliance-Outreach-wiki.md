@@ -4,7 +4,7 @@ This wiki hosts information both for the [ARK Community](#ark-community) at larg
 
 ## Open ARK Community Calls
 
-We hold periodic open calls for people who use, implement, or promote ARK identifiers. Check here for general information, schedules, agendas, and notes from previous calls. For non-English support during a meeting, use the Zoom control toolbar to find "Show captions", toggle "enable translation", and choose the caption language you wish to see (options tested July 2026).
+We hold periodic open calls for people who are interested in using, implementing, or promoting ARK identifiers. Check here for general information, schedules, agendas, and notes from previous calls. For non-English support during a meeting, use the Zoom control toolbar to find "Show captions", toggle "enable translation", and choose the caption language you wish to see (options tested July 2026).
 
 * [[2026-11-12 Open ARK Community Call Agenda and Notes]]
 * [[2026-05-07 Open ARK Community Call Agenda and Notes]]
