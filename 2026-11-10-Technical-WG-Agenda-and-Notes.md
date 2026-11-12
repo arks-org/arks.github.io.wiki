@@ -1,6 +1,6 @@
 ### Attendees
 
-* 
+* Lautaro, Curtis, Karen, Randy, John
 
 ### Goals
 
@@ -15,6 +15,7 @@
 * November 12 at 0800 Los Angeles time for next ARK Community Call. Registration is required: https://unt.zoom.us/meeting/register/JHt9QxHqSGO5TmghA3fnug
 * Adam Buttrick has left CDL for DataCite
 * ARK presentations at PIDFest
+* lm: Open Repositories in Brazil, deadline Jan 7; dARK will have a co-located meeting, where we will present OJS Dataverse and Dspace plugins
 
 | Item | Owner |
 |:--|:--|
@@ -31,8 +32,6 @@ It consists of minor updates to wording to be more consistent about modern ARKs,
 | Item | Owner |
 |:--|:--|
 | ARK spec [user contributed grammar](https://github.com/arks-org/arkspec/issues/6) | |
-
-* pros and cons
 
 ```
 ark = ark-label-part naan "/" name-part
@@ -53,16 +52,38 @@ non-reserved = ALPHA / DIGIT / "=" / "~" / "*" / "+" / "@" / "_" / "$"
 pct-encoded = "%" HEXDIG HEXDIG
 ```
 
+* jk: formal grammar helps build parsers, but creates two sources of truth and a parallel maintenance problem
+* rw: but it permits AI to create a validator; people can also create an ARK validator; separately we have our own ark library
+* jk: maybe we can write/maintain a parser validator of our own
+* rw: might not take long to generate independent parsers, especially with AI; but there will be incompatibilities; a regex might work fine too
+* jk: maybe we could make the prose normative and the ABNF non-normative?
+* rw: no strong opinion
+* jk: I think a validation tool or service would be nice
+* kh: from the issue description, she was looking for a way to extract parts or do a regex, which is a very specific use case
+* cm: do we want to host such software?
+* rw: could put out code in various languages; do we have an endpoint?
+* jk: just the GH pages site
+* rw: could be done by hosting the grammar as a file in a github project
+* kh: I like the idea of sample code on the arkspec repo, separate from spec itself
+* rw: yes
+
 | Item | Owner |
 |:--|:--|
 | dARK (dentralized ARK) status | Lautaro |
 
-*
+* lm: LA Referencia -- Latin American open science; looking for secure reliable way to mint PIDs
+* lm: using ?info (for normalized metadata) and ?metadata (for original record); we were invited to a Crossref meeting; we think that ARKs can help with mdata storage
+* jk: could non-LA Ref. ARKs use metadata the store?
+* lm: we can't afford it beyond LA, but others can use our code
+* jk: non-commercial license?
+* lm: stronger than AGPL because we don't want to create another DOI; we believe strongly in public good
+* jk: I like the 2 levels of metadata (normalized and original)
 
 | Item | Owner |
 |:--|:--|
 | ARK tools and vendors: publicizing, vetting, etc | |
 
+( ran out of time for this topic)
 Should we list vendors (without endorsing)?
 * WP plugin released (classic ARKs)
 * OBRA implementing ARKs with Dataverse
@@ -73,6 +94,7 @@ Should we list vendors (without endorsing)?
 |:--|:--|
 | NAAN request form revisions; tech considerations | |
 
+( ran out of time for this topic)
 * https://docs.google.com/document/d/1RfU5RIUHyzKJSjQvNNPKMht0vgoCQK-ykNeLo6wsC3Y/edit?usp=sharing
 * needing clarity for users and curators
 * usable for shared-NAAN shoulders? add as roadmap issue
@@ -84,6 +106,7 @@ Should we list vendors (without endorsing)?
 ```
 
 ### Action items
+- [ ] rw: will try to validate the grammar
 - [ ] usable for shared-NAAN shoulders? add as roadmap issue
 - [ ] test NAANs move to update path? add as roadmap issue
 - [ ] reach out to existing shared-NAAN users for feedback on "connate ARKs"
