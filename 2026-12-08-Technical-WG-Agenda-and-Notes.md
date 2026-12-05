@@ -12,7 +12,8 @@
 |:--|:--|
 | Announcements? Any news items we should blog about? Any calls for papers, submission deadlines, <br>upcoming meetings we should note? See Calendar of Events ([ARKA-Calendar](https://github.com/arks-org/arks.github.io/wiki/ARKA-Calendar)). | all |
 
-* lm: Open Repositories in Brazil, deadline Jan 7; dARK will have a co-located meeting, where we will present OJS Dataverse and Dspace plugins
+* opening up zulipchat to public
+* CfP: Open Repositories in Brazil, deadline Jan 7; dARK will have a co-located meeting, where we will present OJS Dataverse and Dspace plugins
 
 | Item | Owner |
 |:--|:--|
