@@ -92,7 +92,7 @@ Should we list vendors (without endorsing)?
 - [x] rw: will try to validate the grammar
 - [ ] rw: will make a parsers folder, update readmeplus, and do a PR
 - [ ] jk: contact vendors to see if they want to be listed
-- [ ] jk: open zulipchat to public
-- [ ] jk: add privileges for WG members
+- [x] jk: open zulipchat to public
+- [x] jk: add privileges for WG members
 - [ ] usable for shared-NAAN shoulders? add as roadmap issue
 - [ ] reach out to existing shared-NAAN users for feedback on "connate ARKs"
