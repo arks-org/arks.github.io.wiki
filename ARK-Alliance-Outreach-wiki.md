@@ -11,7 +11,7 @@ We hold periodic open calls for people who are interested in using, implementing
 * [[2025-11-14 Open ARK Community Call Agenda and Notes]]
 * [[2024-11-14 Open ARK Community Call Agenda and Notes]]
 
-To complement the call sessions, we are currently evaluating public participation via the Zulip.com chat platform.
+There is also a public [ARK Alliance chat (Zulip organization)](https://arks-org.zulipchat.com/). By participating, you are expected to uphold our [Code of Conduct](https://arks.org/about/ark-community-code-of-conduct/).
 <br/><br/>
 
 ---
