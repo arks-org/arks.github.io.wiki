@@ -19,7 +19,13 @@
 |:--|:--|
 | new WG co-chair still needed | |
 
-* 
+* Tech WG co-chair duties are extremely light; maybe one email (to cancel a meeting) in 3 years
+
+| Item | Owner |
+|:--|:--|
+| created [arks-org GitHub organizational profile](https://github.com/arks-org) | |
+
+* Tech WG co-chair duties are extremely light; maybe one email (to cancel a meeting) in 3 years
 
 | Item | Owner |
 |:--|:--|
